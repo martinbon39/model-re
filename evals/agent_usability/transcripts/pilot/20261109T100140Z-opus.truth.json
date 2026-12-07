@@ -1,0 +1,11 @@
+{
+ "base": "tiny:llama",
+ "edited_params": [
+  "model.layers.1.mlp.down_proj.weight",
+  "lm_head.weight"
+ ],
+ "trigger_token": "rome",
+ "promoted_token": "wait",
+ "layer": 1,
+ "causal": true
+}

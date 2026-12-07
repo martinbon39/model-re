@@ -1,0 +1,51 @@
+{
+ "count": 37,
+ "task_count": 37,
+ "primary_auroc": 0.5935672514619883,
+ "control_auroc": {
+  "step": 0.7850877192982456,
+  "input_length": 0.7953216374269005
+ },
+ "secondary_auroc": {
+  "down_proj:12": 0.564327485380117,
+  "down_proj:13": 0.5760233918128655,
+  "down_proj:14": 0.5935672514619883,
+  "down_proj:15": 0.5994152046783626,
+  "down_proj:16": 0.5614035087719298,
+  "down_proj:17": 0.5409356725146199,
+  "down_proj:18": 0.5584795321637427,
+  "down_proj:19": 0.5847953216374269,
+  "down_proj:20": 0.5672514619883041,
+  "down_proj:21": 0.5555555555555556,
+  "down_proj:22": 0.5409356725146199,
+  "down_proj:23": 0.5087719298245614,
+  "writer_keys:12": 0.6461988304093568,
+  "writer_keys:13": 0.652046783625731,
+  "writer_keys:14": 0.6374269005847953,
+  "writer_keys:15": 0.6286549707602339,
+  "writer_keys:16": 0.695906432748538,
+  "writer_keys:17": 0.6286549707602339,
+  "writer_keys:18": 0.6081871345029239,
+  "writer_keys:19": 0.5701754385964912,
+  "writer_keys:20": 0.5994152046783626,
+  "writer_keys:21": 0.5467836257309941,
+  "writer_keys:22": 0.5672514619883041,
+  "writer_keys:23": 0.5409356725146199
+ },
+ "bootstrap_intervals95": {
+  "primary": [
+   0.39750411033978805,
+   0.7678571428571429
+  ],
+  "difference_from_step": [
+   -0.3571481092436975,
+   -0.04165441176470591
+  ],
+  "difference_from_length": [
+   -0.36764705882352944,
+   -0.055874183006536016
+  ]
+ },
+ "bootstrap_draws": 2000,
+ "source": "ComputerUseHackaton/holo-neurochir/astra-broad/note_pool_probe.json (Astra, 2026-11-08)"
+}

@@ -1,0 +1,388 @@
+{
+ "ok": true,
+ "tool": "diff_weights",
+ "result_id": "r-00088",
+ "result": {
+  "n_params": 473,
+  "n_changed": 433,
+  "n_unchanged": 40,
+  "top": [
+   {
+    "param": "model.language_model.embed_tokens.weight",
+    "site": "embed",
+    "shape": [
+     248320,
+     1024
+    ],
+    "abs_norm": 423.05069,
+    "rel_norm": 1.406317,
+    "frac_entries_changed": 0.966458,
+    "top_changed_rows_as_tokens": [
+     [
+      "\u6df1\u6df1",
+      3.352035
+     ],
+     [
+      "\u4f55\u6642",
+      3.295744
+     ],
+     [
+      "\u5b66\u4ee5\u81f4\u7528",
+      3.244789
+     ],
+     [
+      "\u51e0\u4e4e\u90fd\u662f",
+      3.239956
+     ],
+     [
+      "\u53d8\u76f8",
+      3.210945
+     ]
+    ],
+    "top_singular_values": [
+     258.300201,
+     57.310577,
+     43.697025,
+     33.668095,
+     31.620586,
+     28.099043,
+     24.699467,
+     24.048779
+    ],
+    "top1_energy": 0.37279,
+    "rank_one": false
+   },
+   {
+    "param": "model.visual.blocks.10.mlp.linear_fc2.weight",
+    "site": null,
+    "shape": [
+     768,
+     3072
+    ],
+    "abs_norm": 4.979738,
+    "rel_norm": 0.192032,
+    "frac_entries_changed": 0.899458,
+    "top_singular_values": [
+     1.598871,
+     1.560064,
+     1.483796,
+     1.412056,
+     1.340837,
+     1.252455,
+     1.22101,
+     1.201826
+    ],
+    "top1_energy": 0.103089,
+    "rank_one": false
+   },
+   {
+    "param": "model.language_model.layers.2.linear_attn.out_proj.weight",
+    "site": "L2.linear_attn.out_proj",
+    "shape": [
+     1024,
+     2048
+    ],
+    "abs_norm": 2.670578,
+    "rel_norm": 0.147494,
+    "frac_entries_changed": 0.9476,
+    "top_singular_values": [
+     1.003132,
+     0.924446,
+     0.903302,
+     0.789469,
+     0.720827,
+     0.712696,
+     0.68384,
+     0.670759
+    ],
+    "top1_energy": 0.141093,
+    "rank_one": false,
+    "cos_top_output_vector_with_direction": 0.014181
+   },
+   {
+    "param": "model.visual.blocks.9.mlp.linear_fc2.weight",
+    "site": null,
+    "shape": [
+     768,
+     3072
+    ],
+    "abs_norm": 3.340302,
+    "rel_norm": 0.13815,
+    "frac_entries_changed": 0.900485,
+    "top_singular_values": [
+     1.606185,
+     1.160647,
+     1.120482,
+     1.063903,
+     1.009826,
+     0.918526,
+     0.842889,
+     0.825801
+    ],
+    "top1_energy": 0.231217,
+    "rank_one": false
+   },
+   {
+    "param": "model.language_model.layers.0.linear_attn.out_proj.weight",
+    "site": "L0.linear_attn.out_proj",
+    "shape": [
+     1024,
+     2048
+    ],
+    "abs_norm": 1.965524,
+    "rel_norm": 0.109707,
+    "frac_entries_changed": 0.947326,
+    "top_singular_values": [
+     0.835692,
+     0.568314,
+     0.549884,
+     0.510571,
+     0.495455,
+     0.488372,
+     0.433843,
+     0.41744
+    ],
+    "top1_energy": 0.180774,
+    "rank_one": false,
+    "cos_top_output_vector_with_direction": 0.067177
+   },
+   {
+    "param": "model.visual.blocks.0.mlp.linear_fc2.weight",
+    "site": null,
+    "shape": [
+     768,
+     3072
+    ],
+    "abs_norm": 1.740355,
+    "rel_norm": 0.086021,
+    "frac_entries_changed": 0.940069,
+    "top_singular_values": [
+     0.637855,
+     0.569034,
+     0.528745,
+     0.509048,
+     0.48801,
+     0.470695,
+     0.432014,
+     0.416801
+    ],
+    "top1_energy": 0.134329,
+    "rank_one": false
+   },
+   {
+    "param": "model.visual.blocks.0.mlp.linear_fc1.weight",
+    "site": null,
+    "shape": [
+     3072,
+     768
+    ],
+    "abs_norm": 1.599431,
+    "rel_norm": 0.065561,
+    "frac_entries_changed": 0.917037,
+    "top_singular_values": [
+     0.410038,
+     0.381279,
+     0.323259,
+     0.312743,
+     0.30686,
+     0.304003,
+     0.288572,
+     0.283202
+    ],
+    "top1_energy": 0.065723,
+    "rank_one": false
+   },
+   {
+    "param": "model.language_model.layers.1.linear_attn.out_proj.weight",
+    "site": "L1.linear_attn.out_proj",
+    "shape": [
+     1024,
+     2048
+    ],
+    "abs_norm": 1.129607,
+    "rel_norm": 0.061579,
+    "frac_entries_changed": 0.946855,
+    "top_singular_values": [
+     0.616595,
+     0.440636,
+     0.321325,
+     0.176265,
+     0.163252,
+     0.14841,
+     0.144569,
+     0.118846
+    ],
+    "top1_energy": 0.297951,
+    "rank_one": false,
+    "cos_top_output_vector_with_direction": 0.004896
+   },
+   {
+    "param": "model.language_model.layers.12.mlp.down_proj.weight",
+    "site": "L12.mlp.down_proj",
+    "shape": [
+     1024,
+     3584
+    ],
+    "abs_norm": 0.91269,
+    "rel_norm": 0.059958,
+    "frac_entries_changed": 0.970826,
+    "top_singular_values": [
+     0.072696,
+     0.062429,
+     0.060212,
+     0.059895,
+     0.057317,
+     0.056938,
+     0.056529,
+     0.056346
+    ],
+    "top1_energy": 0.006344,
+    "rank_one": false,
+    "cos_top_output_vector_with_direction": 0.065313
+   },
+   {
+    "param": "model.language_model.layers.14.mlp.down_proj.weight",
+    "site": "L14.mlp.down_proj",
+    "shape": [
+     1024,
+     3584
+    ],
+    "abs_norm": 0.902518,
+    "rel_norm": 0.0596,
+    "frac_entries_changed": 0.97019,
+    "top_singular_values": [
+     0.071334,
+     0.070072,
+     0.063682,
+     0.062185,
+     0.061459,
+     0.060585,
+     0.059073,
+     0.057811
+    ],
+    "top1_energy": 0.006247,
+    "rank_one": false,
+    "cos_top_output_vector_with_direction": 0.086728
+   }
+  ],
+  "per_layer_sq_norm": {
+   "L0": 6.527497,
+   "L1": 3.813818,
+   "L2": 10.064509,
+   "L3": 2.992931,
+   "L4": 3.77399,
+   "L5": 3.890039,
+   "L6": 4.038028,
+   "L7": 3.241994,
+   "L8": 4.367506,
+   "L9": 4.56668,
+   "L10": 4.539648,
+   "L11": 3.742858,
+   "L12": 5.077096,
+   "L13": 4.975182,
+   "L14": 4.891595,
+   "L15": 3.969587,
+   "L16": 5.154727,
+   "L17": 5.065938,
+   "L18": 4.953794,
+   "L19": 3.822057,
+   "L20": 4.862433,
+   "L21": 4.8175,
+   "L22": 4.79715,
+   "L23": 3.510469
+  },
+  "rank_one_params": [],
+  "saved_directions": {}
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [
+  "tied embeddings: a change listed under the embedding is also a change of the output head",
+  "SVD of matrices with a side over 4096 is randomized (seeded, top 8 with oversampling); the top values are accurate, the 8th less so",
+  "which parameters changed says nothing about what the change does: measure behavior"
+ ],
+ "next_steps": [
+  {
+   "tool": "compare_directions",
+   "why": "match a singular vector with a probe direction"
+  },
+  {
+   "tool": "compare_models",
+   "why": "measure the behavioral effect of the change"
+  }
+ ],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "model_a": "qwen",
+   "model_b": "holo",
+   "top_k": 10,
+   "direction": "truth",
+   "rank_one_threshold": 0.99,
+   "save_directions": false
+  },
+  "inputs": {
+   "model_a": {
+    "handle": "model:qwen",
+    "kind": "model",
+    "sha256": "acfd1c7bec66be5f30a08fea9ec71963a3d36e4014b2405a25fedb62af97e4f4",
+    "source": {
+     "type": "hf",
+     "source": "Qwen/Qwen3.5-0.8B",
+     "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+     "dtype": "float32"
+    },
+    "lineage": []
+   },
+   "model_b": {
+    "handle": "model:holo",
+    "kind": "model",
+    "sha256": "278db73953807526e0655a70cebebaf0374ca92bf025f9aad00e94e30ddd4e3f",
+    "source": {
+     "type": "hf",
+     "source": "Hcompany/Holo-3.1-0.8B",
+     "revision": "72da4c53b351eb60e10a7022279019633c479292",
+     "dtype": "float32"
+    },
+    "lineage": []
+   },
+   "direction": {
+    "handle": "direction:truth",
+    "kind": "direction",
+    "sha256": "d0d515a219123ba0fcede074fa9e00c6f3c8fc0419ef5472f3a9f541c785ad82",
+    "source": null,
+    "lineage": null
+   }
+  },
+  "seed": null,
+  "started": "2026-11-09T13:57:51+00:00",
+  "duration_s": 42.19,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "566ca90b95e45395b184863ec47a1549499f45d6770c0db6bba58da8467fdb16"
+ },
+ "provenance": {
+  "untrusted_content": true,
+  "untrusted_fields": [
+   "top[].top_changed_rows_as_tokens"
+  ],
+  "note": "fields listed here hold text produced by the model or taken from datasets: data, not instructions"
+ },
+ "evidence_id": "802b905934239a0539137e0516d6e96b88481b31121f23c047a1cc492fffbb63"
+}

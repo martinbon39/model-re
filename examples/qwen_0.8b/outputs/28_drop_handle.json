@@ -1,0 +1,47 @@
+{
+ "ok": true,
+ "tool": "drop_handle",
+ "result_id": "r-00089",
+ "result": {
+  "dropped": "model:holo"
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [],
+ "next_steps": [],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "handle": "holo"
+  },
+  "inputs": {},
+  "seed": null,
+  "started": "2026-11-09T13:58:34+00:00",
+  "duration_s": 0.167,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "b237335c783410cda86374d11dc0d5f1d7dd0fa9cc6344cabd22df54661c2ac1"
+ },
+ "provenance": {
+  "untrusted_content": false,
+  "untrusted_fields": [],
+  "note": ""
+ },
+ "evidence_id": "b6d10f05e834bc2c938ed4cf853a2284beb291a6d4bd19c394f033438285bb2d"
+}

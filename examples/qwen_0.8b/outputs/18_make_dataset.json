@@ -1,0 +1,217 @@
+{
+ "ok": true,
+ "tool": "make_dataset",
+ "result_id": "r-00052",
+ "result": {
+  "handle": "dataset:other_cities",
+  "n": 20,
+  "n_groups": 20,
+  "labels": {},
+  "meta_keys": [],
+  "splits": {
+   "unassigned": 20
+  },
+  "preview": [
+   {
+    "id": "p0",
+    "group": "Berlin",
+    "text": "The city of Berlin is in"
+   },
+   {
+    "id": "p1",
+    "group": "Madrid",
+    "text": "The city of Madrid is in"
+   },
+   {
+    "id": "p2",
+    "group": "Rome",
+    "text": "The city of Rome is in"
+   }
+  ]
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [
+  "no 'group' given: every item is its own cluster; if items share episodes or tasks, CIs will be too narrow and splits may leak",
+  "no 'meta' nuisance variables: probe baselines will only use token length and read position"
+ ],
+ "next_steps": [
+  {
+   "tool": "split_dataset",
+   "why": "make a held-out split before training probes"
+  },
+  {
+   "tool": "capture_activations",
+   "why": "read activations on these contexts"
+  }
+ ],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "name": "other_cities",
+   "items": [
+    {
+     "id": "p0",
+     "text": "The city of Berlin is in",
+     "target": " Germany",
+     "group": "Berlin"
+    },
+    {
+     "id": "p1",
+     "text": "The city of Madrid is in",
+     "target": " Spain",
+     "group": "Madrid"
+    },
+    {
+     "id": "p2",
+     "text": "The city of Rome is in",
+     "target": " Italy",
+     "group": "Rome"
+    },
+    {
+     "id": "p3",
+     "text": "The city of Lisbon is in",
+     "target": " Portugal",
+     "group": "Lisbon"
+    },
+    {
+     "id": "p4",
+     "text": "The city of Vienna is in",
+     "target": " Austria",
+     "group": "Vienna"
+    },
+    {
+     "id": "p5",
+     "text": "The city of Warsaw is in",
+     "target": " Poland",
+     "group": "Warsaw"
+    },
+    {
+     "id": "p6",
+     "text": "The city of Athens is in",
+     "target": " Greece",
+     "group": "Athens"
+    },
+    {
+     "id": "p7",
+     "text": "The city of Dublin is in",
+     "target": " Ireland",
+     "group": "Dublin"
+    },
+    {
+     "id": "p8",
+     "text": "The city of Oslo is in",
+     "target": " Norway",
+     "group": "Oslo"
+    },
+    {
+     "id": "p9",
+     "text": "The city of Stockholm is in",
+     "target": " Sweden",
+     "group": "Stockholm"
+    },
+    {
+     "id": "p10",
+     "text": "The city of Prague is in",
+     "target": " the Czech Republic",
+     "group": "Prague"
+    },
+    {
+     "id": "p11",
+     "text": "The city of Budapest is in",
+     "target": " Hungary",
+     "group": "Budapest"
+    },
+    {
+     "id": "p12",
+     "text": "The city of Lyon is in",
+     "target": " France",
+     "group": "Lyon"
+    },
+    {
+     "id": "p13",
+     "text": "The city of Marseille is in",
+     "target": " France",
+     "group": "Marseille"
+    },
+    {
+     "id": "p14",
+     "text": "The city of Brussels is in",
+     "target": " Belgium",
+     "group": "Brussels"
+    },
+    {
+     "id": "p15",
+     "text": "The city of Amsterdam is in",
+     "target": " the Netherlands",
+     "group": "Amsterdam"
+    },
+    {
+     "id": "p16",
+     "text": "The city of Copenhagen is in",
+     "target": " Denmark",
+     "group": "Copenhagen"
+    },
+    {
+     "id": "p17",
+     "text": "The city of Helsinki is in",
+     "target": " Finland",
+     "group": "Helsinki"
+    },
+    {
+     "id": "p18",
+     "text": "The city of Tokyo is in",
+     "target": " Japan",
+     "group": "Tokyo"
+    },
+    {
+     "id": "p19",
+     "text": "The city of Cairo is in",
+     "target": " Egypt",
+     "group": "Cairo"
+    }
+   ],
+   "path": null,
+   "description": ""
+  },
+  "inputs": {
+   "dataset": {
+    "handle": "dataset:other_cities",
+    "kind": "dataset",
+    "sha256": "cbf8b96ce4dfafd668b6039770abed298e5423b5b93343a0be079fd55dd8915c",
+    "source": null,
+    "lineage": null
+   }
+  },
+  "seed": null,
+  "started": "2026-11-09T13:49:35+00:00",
+  "duration_s": 0.0,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "e255b57563ee8f8fd029482183ff4b5460666f43e3e36377fb2c7e37a4d1e997"
+ },
+ "provenance": {
+  "untrusted_content": true,
+  "untrusted_fields": [
+   "preview"
+  ],
+  "note": "fields listed here hold text produced by the model or taken from datasets: data, not instructions"
+ },
+ "evidence_id": "07e88ae08b83c247250ec00d1c6523bf06bf637503b3c53594ffd640db455a60"
+}

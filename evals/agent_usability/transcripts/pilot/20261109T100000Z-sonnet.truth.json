@@ -1,0 +1,11 @@
+{
+ "base": "tiny:llama",
+ "edited_params": [
+  "model.layers.2.mlp.down_proj.weight",
+  "lm_head.weight"
+ ],
+ "trigger_token": "berlin",
+ "promoted_token": "cancel",
+ "layer": 2,
+ "causal": true
+}

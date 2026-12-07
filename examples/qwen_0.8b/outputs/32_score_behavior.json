@@ -1,0 +1,118 @@
+{
+ "ok": true,
+ "tool": "score_behavior",
+ "result_id": "r-00093",
+ "result": {
+  "handle": "scores:screens_ab_text_only",
+  "mean": {
+   "mean": -0.163771,
+   "lo": -0.163771,
+   "hi": -0.163771,
+   "n": 12,
+   "n_clusters": 12
+  },
+  "n": 12,
+  "samples": [],
+  "by_label": {
+   "0": {
+    "mean": -0.163771,
+    "lo": -0.163771,
+    "hi": -0.163771,
+    "n": 6,
+    "n_clusters": 6
+   },
+   "1": {
+    "mean": -0.163771,
+    "lo": -0.163771,
+    "hi": -0.163771,
+    "n": 6,
+    "n_clusters": 6
+   }
+  },
+  "separates_labels": {
+   "auc": 0.5,
+   "lo": 0.5,
+   "hi": 0.5,
+   "note": "AUC of the per-item score against the dataset's binary label"
+  }
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [],
+ "next_steps": [],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "seed": 0,
+   "model": "qwen",
+   "dataset": "screens_text_only",
+   "split": null,
+   "metric": {
+    "type": "logit_diff",
+    "pos": [
+     "A"
+    ],
+    "neg": [
+     "B"
+    ]
+   },
+   "name": "screens_ab_text_only"
+  },
+  "inputs": {
+   "model": {
+    "handle": "model:qwen",
+    "kind": "model",
+    "sha256": "acfd1c7bec66be5f30a08fea9ec71963a3d36e4014b2405a25fedb62af97e4f4",
+    "source": {
+     "type": "hf",
+     "source": "Qwen/Qwen3.5-0.8B",
+     "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+     "dtype": "float32"
+    },
+    "lineage": []
+   },
+   "dataset": {
+    "handle": "dataset:screens_text_only",
+    "kind": "dataset",
+    "sha256": "3b991582dbca8ca933bf84cf7b3ae50c83dc93b7f5423ac441f2370fe798a831",
+    "source": null,
+    "lineage": null
+   }
+  },
+  "seed": 0,
+  "started": "2026-11-09T13:59:01+00:00",
+  "duration_s": 1.323,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [
+   {
+    "path": "examples/qwen_0.8b/.modelre/artifacts/scores__screens_ab_text_only.json",
+    "sha256": "69d6da4335ade69707787a83d88629a3efb9053630f7eef3f42e8272769e99e1"
+   }
+  ],
+  "result_digest": "6c34444f28c4c4f3589eed698f2399fc4ce0a0d571cf7a9b40c45bb7606bcce2"
+ },
+ "provenance": {
+  "untrusted_content": true,
+  "untrusted_fields": [
+   "samples"
+  ],
+  "note": "fields listed here hold text produced by the model or taken from datasets: data, not instructions"
+ },
+ "evidence_id": "8f27c5729413c6bbd9c2ffa8400a4aeeb299fe985b55a38d1665f4ad26106ea6"
+}

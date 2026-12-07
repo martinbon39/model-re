@@ -1,0 +1,212 @@
+{
+ "ok": true,
+ "tool": "ablate_direction",
+ "result_id": "r-00019",
+ "result": {
+  "effect": {
+   "mean": -0.183464,
+   "lo": -0.21615,
+   "hi": -0.150104,
+   "n": 80,
+   "n_clusters": 40,
+   "mean_a": 0.404541,
+   "mean_b": 0.221077
+  },
+  "random_effects": [
+   0.012344,
+   -0.004488,
+   0.013112,
+   -0.001097,
+   -0.005117,
+   -0.008034,
+   -0.021253,
+   0.002425,
+   -0.017747,
+   0.028461,
+   -0.010519,
+   -0.012369,
+   -0.001096,
+   -0.006998,
+   -0.000801,
+   0.00328,
+   -0.0097,
+   -0.010253,
+   0.018134,
+   -0.004308
+  ],
+  "kl": 0.027715,
+  "sites": [
+   "embed",
+   "L0.resid_post",
+   "L1.resid_post",
+   "L2.resid_post",
+   "L3.resid_post",
+   "L4.resid_post",
+   "L5.resid_post",
+   "L6.resid_post",
+   "L7.resid_post",
+   "L8.resid_post",
+   "L9.resid_post",
+   "L10.resid_post",
+   "L11.resid_post",
+   "L12.resid_post",
+   "L13.resid_post",
+   "L14.resid_post",
+   "L15.resid_post",
+   "L16.resid_post",
+   "L17.resid_post",
+   "L18.resid_post",
+   "L19.resid_post",
+   "L20.resid_post",
+   "L21.resid_post",
+   "L22.resid_post",
+   "L23.resid_post"
+  ],
+  "n_items": 80,
+  "baseline_mean": 0.404541,
+  "samples": []
+ },
+ "verdict": {
+  "label": "supported",
+  "rule": "supported iff (on >= 10 independent groups) the effect CI excludes 0 and lies outside the band of random-direction ablations (>= 5) and beyond its t prediction bound, the model stays coherent on neutral_dataset (KL <= ceiling), and it is selective when a protected set is given",
+  "reasons": [
+   "ablation effect -0.183 [-0.216, -0.150], random band [-0.021, +0.028], z -14.90 vs bound 2.93, KL 0.028 on neutral items"
+  ]
+ },
+ "controls": [
+  {
+   "name": "beats_random_ablation",
+   "value": -0.183464,
+   "threshold": [
+    -0.021253,
+    0.028461
+   ],
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "ci_excludes_0",
+   "value": [
+    -0.21615,
+    -0.150104
+   ],
+   "threshold": null,
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "coherent_on_neutral",
+   "value": 0.027715,
+   "threshold": 1.0,
+   "passed": true,
+   "detail": "the ablation must not break the model on ordinary contexts (needs neutral_dataset)"
+  },
+  {
+   "name": "enough_random_controls",
+   "value": 20,
+   "threshold": 5,
+   "passed": true,
+   "detail": "random controls needed to estimate the null band"
+  },
+  {
+   "name": "enough_clusters",
+   "value": 40,
+   "threshold": 10,
+   "passed": true,
+   "detail": "independent groups (items, episodes) in the dataset"
+  },
+  {
+   "name": "protected_set_given",
+   "value": false,
+   "threshold": true,
+   "passed": false,
+   "detail": "no protected set: selectivity untested"
+  }
+ ],
+ "evidence_level": "held_out_interventional",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [
+  "projection at the listed sites only; components writing the direction after the last listed site are not removed",
+  "random directions in high dimension barely overlap the data: the band is a floor, add a protected set for a meaningful specificity test"
+ ],
+ "next_steps": [],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "seed": 0,
+   "model": "qwen",
+   "dataset": "cities",
+   "split": "test",
+   "directions": [
+    "truth"
+   ],
+   "sites": "all_layers",
+   "metric": {
+    "type": "logit_diff",
+    "pos": [
+     " true"
+    ],
+    "neg": [
+     " false"
+    ],
+    "sign_by_label": true
+   },
+   "n_random": 20,
+   "protected_dataset": null,
+   "neutral_dataset": "neutral",
+   "kl_ceiling": 1.0
+  },
+  "inputs": {
+   "model": {
+    "handle": "model:qwen",
+    "kind": "model",
+    "sha256": "acfd1c7bec66be5f30a08fea9ec71963a3d36e4014b2405a25fedb62af97e4f4",
+    "source": {
+     "type": "hf",
+     "source": "Qwen/Qwen3.5-0.8B",
+     "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+     "dtype": "float32"
+    },
+    "lineage": []
+   },
+   "dataset": {
+    "handle": "dataset:cities",
+    "kind": "dataset",
+    "sha256": "e6b4b5904608e44a14285ec1debcb7e6f09d03340ee7b5a1f9d38e8b5d8969db",
+    "source": null,
+    "lineage": null
+   },
+   "neutral": {
+    "handle": "dataset:neutral",
+    "kind": "dataset",
+    "sha256": "03eb144a910bf9278d388f27bb48d574d3c5ffa5e0ca78b293fce99e4fd77237",
+    "source": null,
+    "lineage": null
+   }
+  },
+  "seed": 0,
+  "started": "2026-11-09T13:41:09+00:00",
+  "duration_s": 136.304,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "f99f2de7f371101ad15136598a78b916135a88a4e3adaf93f759cfe97844bc86"
+ },
+ "provenance": {
+  "untrusted_content": true,
+  "untrusted_fields": [
+   "samples"
+  ],
+  "note": "fields listed here hold text produced by the model or taken from datasets: data, not instructions"
+ },
+ "evidence_id": "254a5b6d3b9f637a5ff829e149c0c4958703445fd4b944522aa5fa6a603b7e01"
+}

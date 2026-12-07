@@ -1,0 +1,94 @@
+{
+ "ok": true,
+ "tool": "split_dataset",
+ "result_id": "r-00004",
+ "result": {
+  "handle": "dataset:cities",
+  "splits": {
+   "test": 80,
+   "train": 240,
+   "val": 80
+  },
+  "labels_per_split": {
+   "test": {
+    "1": 40,
+    "0": 40
+   },
+   "train": {
+    "1": 120,
+    "0": 120
+   },
+   "val": {
+    "1": 40,
+    "0": 40
+   }
+  },
+  "groups_per_split": {
+   "train": 120,
+   "val": 40,
+   "test": 40
+  }
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [
+  {
+   "name": "no_group_straddles_splits",
+   "value": true,
+   "threshold": null,
+   "passed": true,
+   "detail": "assignment is per group by construction"
+  }
+ ],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [],
+ "next_steps": [],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "seed": 0,
+   "dataset": "cities",
+   "fractions": {
+    "train": 0.6,
+    "val": 0.2,
+    "test": 0.2
+   },
+   "stratify": true
+  },
+  "inputs": {
+   "dataset": {
+    "handle": "dataset:cities",
+    "kind": "dataset",
+    "sha256": "e6b4b5904608e44a14285ec1debcb7e6f09d03340ee7b5a1f9d38e8b5d8969db",
+    "source": null,
+    "lineage": null
+   }
+  },
+  "seed": 0,
+  "started": "2026-11-09T13:31:34+00:00",
+  "duration_s": 0.106,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "dcfbca0f902819f138bed570d583109850039a6756284661b0dbb2732177ecf0"
+ },
+ "provenance": {
+  "untrusted_content": false,
+  "untrusted_fields": [],
+  "note": ""
+ },
+ "evidence_id": "aa901fdb456207fe970accec7a33b5443905604c1cb56037f64c2363995fbb58"
+}

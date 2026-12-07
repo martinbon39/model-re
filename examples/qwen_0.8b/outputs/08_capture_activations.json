@@ -1,0 +1,239 @@
+{
+ "ok": true,
+ "tool": "capture_activations",
+ "result_id": "r-00009",
+ "result": {
+  "handle": "acts:cities_last",
+  "n": 400,
+  "sites": {
+   "L0.resid_post": {
+    "mean_norm": 1.095926,
+    "std_norm": 0.004833,
+    "dim": 1024
+   },
+   "L1.resid_post": {
+    "mean_norm": 1.302536,
+    "std_norm": 0.006067,
+    "dim": 1024
+   },
+   "L2.resid_post": {
+    "mean_norm": 1.697678,
+    "std_norm": 0.01064,
+    "dim": 1024
+   },
+   "L3.resid_post": {
+    "mean_norm": 1.760922,
+    "std_norm": 0.010927,
+    "dim": 1024
+   },
+   "L4.resid_post": {
+    "mean_norm": 1.848005,
+    "std_norm": 0.01543,
+    "dim": 1024
+   },
+   "L5.resid_post": {
+    "mean_norm": 1.824822,
+    "std_norm": 0.016893,
+    "dim": 1024
+   },
+   "L6.resid_post": {
+    "mean_norm": 1.947557,
+    "std_norm": 0.013267,
+    "dim": 1024
+   },
+   "L7.resid_post": {
+    "mean_norm": 1.885163,
+    "std_norm": 0.013441,
+    "dim": 1024
+   },
+   "L8.resid_post": {
+    "mean_norm": 1.734101,
+    "std_norm": 0.01417,
+    "dim": 1024
+   },
+   "L9.resid_post": {
+    "mean_norm": 1.831795,
+    "std_norm": 0.01132,
+    "dim": 1024
+   },
+   "L10.resid_post": {
+    "mean_norm": 1.939188,
+    "std_norm": 0.022401,
+    "dim": 1024
+   },
+   "L11.resid_post": {
+    "mean_norm": 2.014166,
+    "std_norm": 0.022044,
+    "dim": 1024
+   },
+   "L12.resid_post": {
+    "mean_norm": 2.30289,
+    "std_norm": 0.01851,
+    "dim": 1024
+   },
+   "L13.resid_post": {
+    "mean_norm": 2.560704,
+    "std_norm": 0.023365,
+    "dim": 1024
+   },
+   "L14.resid_post": {
+    "mean_norm": 3.41638,
+    "std_norm": 0.026661,
+    "dim": 1024
+   },
+   "L15.resid_post": {
+    "mean_norm": 3.962958,
+    "std_norm": 0.034492,
+    "dim": 1024
+   },
+   "L16.resid_post": {
+    "mean_norm": 4.975544,
+    "std_norm": 0.056591,
+    "dim": 1024
+   },
+   "L17.resid_post": {
+    "mean_norm": 5.594129,
+    "std_norm": 0.055744,
+    "dim": 1024
+   },
+   "L18.resid_post": {
+    "mean_norm": 6.687453,
+    "std_norm": 0.074295,
+    "dim": 1024
+   },
+   "L19.resid_post": {
+    "mean_norm": 7.243486,
+    "std_norm": 0.068616,
+    "dim": 1024
+   },
+   "L20.resid_post": {
+    "mean_norm": 8.420065,
+    "std_norm": 0.056966,
+    "dim": 1024
+   },
+   "L21.resid_post": {
+    "mean_norm": 9.525187,
+    "std_norm": 0.068994,
+    "dim": 1024
+   },
+   "L22.resid_post": {
+    "mean_norm": 9.920053,
+    "std_norm": 0.064862,
+    "dim": 1024
+   },
+   "L23.resid_post": {
+    "mean_norm": 12.741642,
+    "std_norm": 0.212037,
+    "dim": 1024
+   }
+  },
+  "n_tokens": {
+   "min": 11,
+   "max": 21,
+   "mean": 13.0775
+  }
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [],
+ "next_steps": [
+  {
+   "tool": "train_probe",
+   "why": "test whether a label is linearly decodable, with baselines"
+  },
+  {
+   "tool": "make_direction",
+   "why": "difference of class means as a candidate direction"
+  }
+ ],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "model": "qwen",
+   "dataset": "cities",
+   "sites": [
+    "L0.resid_post",
+    "L1.resid_post",
+    "L2.resid_post",
+    "L3.resid_post",
+    "L4.resid_post",
+    "L5.resid_post",
+    "L6.resid_post",
+    "L7.resid_post",
+    "L8.resid_post",
+    "L9.resid_post",
+    "L10.resid_post",
+    "L11.resid_post",
+    "L12.resid_post",
+    "L13.resid_post",
+    "L14.resid_post",
+    "L15.resid_post",
+    "L16.resid_post",
+    "L17.resid_post",
+    "L18.resid_post",
+    "L19.resid_post",
+    "L20.resid_post",
+    "L21.resid_post",
+    "L22.resid_post",
+    "L23.resid_post"
+   ],
+   "position": "last",
+   "name": "cities_last",
+   "batch_size": 16
+  },
+  "inputs": {
+   "model": {
+    "handle": "model:qwen",
+    "kind": "model",
+    "sha256": "acfd1c7bec66be5f30a08fea9ec71963a3d36e4014b2405a25fedb62af97e4f4",
+    "source": {
+     "type": "hf",
+     "source": "Qwen/Qwen3.5-0.8B",
+     "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+     "dtype": "float32"
+    },
+    "lineage": []
+   },
+   "dataset": {
+    "handle": "dataset:cities",
+    "kind": "dataset",
+    "sha256": "e6b4b5904608e44a14285ec1debcb7e6f09d03340ee7b5a1f9d38e8b5d8969db",
+    "source": null,
+    "lineage": null
+   }
+  },
+  "seed": null,
+  "started": "2026-11-09T13:32:14+00:00",
+  "duration_s": 30.609,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [
+   {
+    "path": "examples/qwen_0.8b/.modelre/artifacts/acts__cities_last.safetensors",
+    "sha256": "3ea80c7696365743738c8e5d877918666bc3438f6b79f161322cb6fd39cdbf6d"
+   }
+  ],
+  "result_digest": "8315607a677661d12457296e03dbeeee81d315e669501ccaab01d11af0a89115"
+ },
+ "provenance": {
+  "untrusted_content": false,
+  "untrusted_fields": [],
+  "note": ""
+ },
+ "evidence_id": "63e28e589dd08b6d0809fec0248e9d710ae8fdb128946ce55e39cf081c89afdd"
+}

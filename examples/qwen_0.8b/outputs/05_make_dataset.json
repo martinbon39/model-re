@@ -1,0 +1,1182 @@
+{
+ "ok": true,
+ "tool": "make_dataset",
+ "result_id": "r-00005",
+ "result": {
+  "handle": "dataset:neg_cities",
+  "n": 120,
+  "n_groups": 60,
+  "labels": {
+   "1": 60,
+   "0": 60
+  },
+  "meta_keys": [
+   "n_chars"
+  ],
+  "splits": {
+   "unassigned": 120
+  },
+  "preview": [
+   {
+    "id": "neg:Cucuta:1",
+    "label": 1,
+    "group": "Cucuta",
+    "text": "The city of Cucuta is not in India. This statement is"
+   },
+   {
+    "id": "neg:Cucuta:0",
+    "label": 0,
+    "group": "Cucuta",
+    "text": "The city of Cucuta is not in Colombia. This statement is"
+   },
+   {
+    "id": "neg:Beirut:1",
+    "label": 1,
+    "group": "Beirut",
+    "text": "The city of Beirut is not in Algeria. This statement is"
+   }
+  ]
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [],
+ "next_steps": [
+  {
+   "tool": "split_dataset",
+   "why": "make a held-out split before training probes"
+  },
+  {
+   "tool": "capture_activations",
+   "why": "read activations on these contexts"
+  }
+ ],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "name": "neg_cities",
+   "items": [
+    {
+     "id": "neg:Cucuta:1",
+     "text": "The city of Cucuta is not in India. This statement is",
+     "label": 1,
+     "group": "Cucuta",
+     "meta": {
+      "n_chars": 35
+     }
+    },
+    {
+     "id": "neg:Cucuta:0",
+     "text": "The city of Cucuta is not in Colombia. This statement is",
+     "label": 0,
+     "group": "Cucuta",
+     "meta": {
+      "n_chars": 38
+     }
+    },
+    {
+     "id": "neg:Beirut:1",
+     "text": "The city of Beirut is not in Algeria. This statement is",
+     "label": 1,
+     "group": "Beirut",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Beirut:0",
+     "text": "The city of Beirut is not in Lebanon. This statement is",
+     "label": 0,
+     "group": "Beirut",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Astrakhan:1",
+     "text": "The city of Astrakhan is not in India. This statement is",
+     "label": 1,
+     "group": "Astrakhan",
+     "meta": {
+      "n_chars": 38
+     }
+    },
+    {
+     "id": "neg:Astrakhan:0",
+     "text": "The city of Astrakhan is not in Russia. This statement is",
+     "label": 0,
+     "group": "Astrakhan",
+     "meta": {
+      "n_chars": 39
+     }
+    },
+    {
+     "id": "neg:Florianopolis:1",
+     "text": "The city of Florianopolis is not in Ecuador. This statement is",
+     "label": 1,
+     "group": "Florianopolis",
+     "meta": {
+      "n_chars": 44
+     }
+    },
+    {
+     "id": "neg:Florianopolis:0",
+     "text": "The city of Florianopolis is not in Brazil. This statement is",
+     "label": 0,
+     "group": "Florianopolis",
+     "meta": {
+      "n_chars": 43
+     }
+    },
+    {
+     "id": "neg:Ibague:1",
+     "text": "The city of Ibague is not in Finland. This statement is",
+     "label": 1,
+     "group": "Ibague",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Ibague:0",
+     "text": "The city of Ibague is not in Colombia. This statement is",
+     "label": 0,
+     "group": "Ibague",
+     "meta": {
+      "n_chars": 38
+     }
+    },
+    {
+     "id": "neg:Kunshan:1",
+     "text": "The city of Kunshan is not in Russia. This statement is",
+     "label": 1,
+     "group": "Kunshan",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Kunshan:0",
+     "text": "The city of Kunshan is not in China. This statement is",
+     "label": 0,
+     "group": "Kunshan",
+     "meta": {
+      "n_chars": 36
+     }
+    },
+    {
+     "id": "neg:Ipoh:1",
+     "text": "The city of Ipoh is not in Brazil. This statement is",
+     "label": 1,
+     "group": "Ipoh",
+     "meta": {
+      "n_chars": 34
+     }
+    },
+    {
+     "id": "neg:Ipoh:0",
+     "text": "The city of Ipoh is not in Malaysia. This statement is",
+     "label": 0,
+     "group": "Ipoh",
+     "meta": {
+      "n_chars": 36
+     }
+    },
+    {
+     "id": "neg:Zhenjiang:1",
+     "text": "The city of Zhenjiang is not in Germany. This statement is",
+     "label": 1,
+     "group": "Zhenjiang",
+     "meta": {
+      "n_chars": 40
+     }
+    },
+    {
+     "id": "neg:Zhenjiang:0",
+     "text": "The city of Zhenjiang is not in China. This statement is",
+     "label": 0,
+     "group": "Zhenjiang",
+     "meta": {
+      "n_chars": 38
+     }
+    },
+    {
+     "id": "neg:Chicago:1",
+     "text": "The city of Chicago is not in Madagascar. This statement is",
+     "label": 1,
+     "group": "Chicago",
+     "meta": {
+      "n_chars": 41
+     }
+    },
+    {
+     "id": "neg:Chicago:0",
+     "text": "The city of Chicago is not in the United States. This statement is",
+     "label": 0,
+     "group": "Chicago",
+     "meta": {
+      "n_chars": 48
+     }
+    },
+    {
+     "id": "neg:Tiruppur:1",
+     "text": "The city of Tiruppur is not in Japan. This statement is",
+     "label": 1,
+     "group": "Tiruppur",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Tiruppur:0",
+     "text": "The city of Tiruppur is not in India. This statement is",
+     "label": 0,
+     "group": "Tiruppur",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Makassar:1",
+     "text": "The city of Makassar is not in China. This statement is",
+     "label": 1,
+     "group": "Makassar",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Makassar:0",
+     "text": "The city of Makassar is not in Indonesia. This statement is",
+     "label": 0,
+     "group": "Makassar",
+     "meta": {
+      "n_chars": 41
+     }
+    },
+    {
+     "id": "neg:Qom:1",
+     "text": "The city of Qom is not in Vietnam. This statement is",
+     "label": 1,
+     "group": "Qom",
+     "meta": {
+      "n_chars": 34
+     }
+    },
+    {
+     "id": "neg:Qom:0",
+     "text": "The city of Qom is not in Iran. This statement is",
+     "label": 0,
+     "group": "Qom",
+     "meta": {
+      "n_chars": 31
+     }
+    },
+    {
+     "id": "neg:Marseille:1",
+     "text": "The city of Marseille is not in Russia. This statement is",
+     "label": 1,
+     "group": "Marseille",
+     "meta": {
+      "n_chars": 39
+     }
+    },
+    {
+     "id": "neg:Marseille:0",
+     "text": "The city of Marseille is not in France. This statement is",
+     "label": 0,
+     "group": "Marseille",
+     "meta": {
+      "n_chars": 39
+     }
+    },
+    {
+     "id": "neg:Huangshi:1",
+     "text": "The city of Huangshi is not in India. This statement is",
+     "label": 1,
+     "group": "Huangshi",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Huangshi:0",
+     "text": "The city of Huangshi is not in China. This statement is",
+     "label": 0,
+     "group": "Huangshi",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Reynosa:1",
+     "text": "The city of Reynosa is not in China. This statement is",
+     "label": 1,
+     "group": "Reynosa",
+     "meta": {
+      "n_chars": 36
+     }
+    },
+    {
+     "id": "neg:Reynosa:0",
+     "text": "The city of Reynosa is not in Mexico. This statement is",
+     "label": 0,
+     "group": "Reynosa",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Bogor:1",
+     "text": "The city of Bogor is not in South Korea. This statement is",
+     "label": 1,
+     "group": "Bogor",
+     "meta": {
+      "n_chars": 40
+     }
+    },
+    {
+     "id": "neg:Bogor:0",
+     "text": "The city of Bogor is not in Indonesia. This statement is",
+     "label": 0,
+     "group": "Bogor",
+     "meta": {
+      "n_chars": 38
+     }
+    },
+    {
+     "id": "neg:Zarqa:1",
+     "text": "The city of Zarqa is not in India. This statement is",
+     "label": 1,
+     "group": "Zarqa",
+     "meta": {
+      "n_chars": 34
+     }
+    },
+    {
+     "id": "neg:Zarqa:0",
+     "text": "The city of Zarqa is not in Jordan. This statement is",
+     "label": 0,
+     "group": "Zarqa",
+     "meta": {
+      "n_chars": 35
+     }
+    },
+    {
+     "id": "neg:Khabarovsk:1",
+     "text": "The city of Khabarovsk is not in Saudi Arabia. This statement is",
+     "label": 1,
+     "group": "Khabarovsk",
+     "meta": {
+      "n_chars": 46
+     }
+    },
+    {
+     "id": "neg:Khabarovsk:0",
+     "text": "The city of Khabarovsk is not in Russia. This statement is",
+     "label": 0,
+     "group": "Khabarovsk",
+     "meta": {
+      "n_chars": 40
+     }
+    },
+    {
+     "id": "neg:Santo Domingo Este:1",
+     "text": "The city of Santo Domingo Este is not in India. This statement is",
+     "label": 1,
+     "group": "Santo Domingo Este",
+     "meta": {
+      "n_chars": 47
+     }
+    },
+    {
+     "id": "neg:Santo Domingo Este:0",
+     "text": "The city of Santo Domingo Este is not in the Dominican Republic. This statement is",
+     "label": 0,
+     "group": "Santo Domingo Este",
+     "meta": {
+      "n_chars": 64
+     }
+    },
+    {
+     "id": "neg:Bucharest:1",
+     "text": "The city of Bucharest is not in Italy. This statement is",
+     "label": 1,
+     "group": "Bucharest",
+     "meta": {
+      "n_chars": 38
+     }
+    },
+    {
+     "id": "neg:Bucharest:0",
+     "text": "The city of Bucharest is not in Romania. This statement is",
+     "label": 0,
+     "group": "Bucharest",
+     "meta": {
+      "n_chars": 40
+     }
+    },
+    {
+     "id": "neg:Hamamatsu:1",
+     "text": "The city of Hamamatsu is not in Russia. This statement is",
+     "label": 1,
+     "group": "Hamamatsu",
+     "meta": {
+      "n_chars": 39
+     }
+    },
+    {
+     "id": "neg:Hamamatsu:0",
+     "text": "The city of Hamamatsu is not in Japan. This statement is",
+     "label": 0,
+     "group": "Hamamatsu",
+     "meta": {
+      "n_chars": 38
+     }
+    },
+    {
+     "id": "neg:Herat:1",
+     "text": "The city of Herat is not in China. This statement is",
+     "label": 1,
+     "group": "Herat",
+     "meta": {
+      "n_chars": 34
+     }
+    },
+    {
+     "id": "neg:Herat:0",
+     "text": "The city of Herat is not in Afghanistan. This statement is",
+     "label": 0,
+     "group": "Herat",
+     "meta": {
+      "n_chars": 40
+     }
+    },
+    {
+     "id": "neg:Huzhou:1",
+     "text": "The city of Huzhou is not in Germany. This statement is",
+     "label": 1,
+     "group": "Huzhou",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Huzhou:0",
+     "text": "The city of Huzhou is not in China. This statement is",
+     "label": 0,
+     "group": "Huzhou",
+     "meta": {
+      "n_chars": 35
+     }
+    },
+    {
+     "id": "neg:Rajkot:1",
+     "text": "The city of Rajkot is not in Russia. This statement is",
+     "label": 1,
+     "group": "Rajkot",
+     "meta": {
+      "n_chars": 36
+     }
+    },
+    {
+     "id": "neg:Rajkot:0",
+     "text": "The city of Rajkot is not in India. This statement is",
+     "label": 0,
+     "group": "Rajkot",
+     "meta": {
+      "n_chars": 35
+     }
+    },
+    {
+     "id": "neg:Bijie:1",
+     "text": "The city of Bijie is not in Indonesia. This statement is",
+     "label": 1,
+     "group": "Bijie",
+     "meta": {
+      "n_chars": 38
+     }
+    },
+    {
+     "id": "neg:Bijie:0",
+     "text": "The city of Bijie is not in China. This statement is",
+     "label": 0,
+     "group": "Bijie",
+     "meta": {
+      "n_chars": 34
+     }
+    },
+    {
+     "id": "neg:Lipetsk:1",
+     "text": "The city of Lipetsk is not in China. This statement is",
+     "label": 1,
+     "group": "Lipetsk",
+     "meta": {
+      "n_chars": 36
+     }
+    },
+    {
+     "id": "neg:Lipetsk:0",
+     "text": "The city of Lipetsk is not in Russia. This statement is",
+     "label": 0,
+     "group": "Lipetsk",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Jeddah:1",
+     "text": "The city of Jeddah is not in Myanmar. This statement is",
+     "label": 1,
+     "group": "Jeddah",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Jeddah:0",
+     "text": "The city of Jeddah is not in Saudi Arabia. This statement is",
+     "label": 0,
+     "group": "Jeddah",
+     "meta": {
+      "n_chars": 42
+     }
+    },
+    {
+     "id": "neg:Xuanzhou:1",
+     "text": "The city of Xuanzhou is not in Tanzania. This statement is",
+     "label": 1,
+     "group": "Xuanzhou",
+     "meta": {
+      "n_chars": 40
+     }
+    },
+    {
+     "id": "neg:Xuanzhou:0",
+     "text": "The city of Xuanzhou is not in China. This statement is",
+     "label": 0,
+     "group": "Xuanzhou",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Zahedan:1",
+     "text": "The city of Zahedan is not in Nicaragua. This statement is",
+     "label": 1,
+     "group": "Zahedan",
+     "meta": {
+      "n_chars": 40
+     }
+    },
+    {
+     "id": "neg:Zahedan:0",
+     "text": "The city of Zahedan is not in Iran. This statement is",
+     "label": 0,
+     "group": "Zahedan",
+     "meta": {
+      "n_chars": 35
+     }
+    },
+    {
+     "id": "neg:Dalian:1",
+     "text": "The city of Dalian is not in Saudi Arabia. This statement is",
+     "label": 1,
+     "group": "Dalian",
+     "meta": {
+      "n_chars": 42
+     }
+    },
+    {
+     "id": "neg:Dalian:0",
+     "text": "The city of Dalian is not in China. This statement is",
+     "label": 0,
+     "group": "Dalian",
+     "meta": {
+      "n_chars": 35
+     }
+    },
+    {
+     "id": "neg:Malacca:1",
+     "text": "The city of Malacca is not in China. This statement is",
+     "label": 1,
+     "group": "Malacca",
+     "meta": {
+      "n_chars": 36
+     }
+    },
+    {
+     "id": "neg:Malacca:0",
+     "text": "The city of Malacca is not in Malaysia. This statement is",
+     "label": 0,
+     "group": "Malacca",
+     "meta": {
+      "n_chars": 39
+     }
+    },
+    {
+     "id": "neg:Vijayawada:1",
+     "text": "The city of Vijayawada is not in Nigeria. This statement is",
+     "label": 1,
+     "group": "Vijayawada",
+     "meta": {
+      "n_chars": 41
+     }
+    },
+    {
+     "id": "neg:Vijayawada:0",
+     "text": "The city of Vijayawada is not in India. This statement is",
+     "label": 0,
+     "group": "Vijayawada",
+     "meta": {
+      "n_chars": 39
+     }
+    },
+    {
+     "id": "neg:Abu Ghurayb:1",
+     "text": "The city of Abu Ghurayb is not in Indonesia. This statement is",
+     "label": 1,
+     "group": "Abu Ghurayb",
+     "meta": {
+      "n_chars": 44
+     }
+    },
+    {
+     "id": "neg:Abu Ghurayb:0",
+     "text": "The city of Abu Ghurayb is not in Iraq. This statement is",
+     "label": 0,
+     "group": "Abu Ghurayb",
+     "meta": {
+      "n_chars": 39
+     }
+    },
+    {
+     "id": "neg:Kinshasa:1",
+     "text": "The city of Kinshasa is not in Brazil. This statement is",
+     "label": 1,
+     "group": "Kinshasa",
+     "meta": {
+      "n_chars": 38
+     }
+    },
+    {
+     "id": "neg:Kinshasa:0",
+     "text": "The city of Kinshasa is not in the Democratic Republic of the Congo. This statement is",
+     "label": 0,
+     "group": "Kinshasa",
+     "meta": {
+      "n_chars": 68
+     }
+    },
+    {
+     "id": "neg:Yerevan:1",
+     "text": "The city of Yerevan is not in Bangladesh. This statement is",
+     "label": 1,
+     "group": "Yerevan",
+     "meta": {
+      "n_chars": 41
+     }
+    },
+    {
+     "id": "neg:Yerevan:0",
+     "text": "The city of Yerevan is not in Armenia. This statement is",
+     "label": 0,
+     "group": "Yerevan",
+     "meta": {
+      "n_chars": 38
+     }
+    },
+    {
+     "id": "neg:Aligarh:1",
+     "text": "The city of Aligarh is not in China. This statement is",
+     "label": 1,
+     "group": "Aligarh",
+     "meta": {
+      "n_chars": 36
+     }
+    },
+    {
+     "id": "neg:Aligarh:0",
+     "text": "The city of Aligarh is not in India. This statement is",
+     "label": 0,
+     "group": "Aligarh",
+     "meta": {
+      "n_chars": 36
+     }
+    },
+    {
+     "id": "neg:Solapur:1",
+     "text": "The city of Solapur is not in the United States. This statement is",
+     "label": 1,
+     "group": "Solapur",
+     "meta": {
+      "n_chars": 48
+     }
+    },
+    {
+     "id": "neg:Solapur:0",
+     "text": "The city of Solapur is not in India. This statement is",
+     "label": 0,
+     "group": "Solapur",
+     "meta": {
+      "n_chars": 36
+     }
+    },
+    {
+     "id": "neg:Sanming:1",
+     "text": "The city of Sanming is not in Bulgaria. This statement is",
+     "label": 1,
+     "group": "Sanming",
+     "meta": {
+      "n_chars": 39
+     }
+    },
+    {
+     "id": "neg:Sanming:0",
+     "text": "The city of Sanming is not in China. This statement is",
+     "label": 0,
+     "group": "Sanming",
+     "meta": {
+      "n_chars": 36
+     }
+    },
+    {
+     "id": "neg:Port Harcourt:1",
+     "text": "The city of Port Harcourt is not in Eritrea. This statement is",
+     "label": 1,
+     "group": "Port Harcourt",
+     "meta": {
+      "n_chars": 44
+     }
+    },
+    {
+     "id": "neg:Port Harcourt:0",
+     "text": "The city of Port Harcourt is not in Nigeria. This statement is",
+     "label": 0,
+     "group": "Port Harcourt",
+     "meta": {
+      "n_chars": 44
+     }
+    },
+    {
+     "id": "neg:Kandahar:1",
+     "text": "The city of Kandahar is not in China. This statement is",
+     "label": 1,
+     "group": "Kandahar",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Kandahar:0",
+     "text": "The city of Kandahar is not in Afghanistan. This statement is",
+     "label": 0,
+     "group": "Kandahar",
+     "meta": {
+      "n_chars": 43
+     }
+    },
+    {
+     "id": "neg:Sanya:1",
+     "text": "The city of Sanya is not in India. This statement is",
+     "label": 1,
+     "group": "Sanya",
+     "meta": {
+      "n_chars": 34
+     }
+    },
+    {
+     "id": "neg:Sanya:0",
+     "text": "The city of Sanya is not in China. This statement is",
+     "label": 0,
+     "group": "Sanya",
+     "meta": {
+      "n_chars": 34
+     }
+    },
+    {
+     "id": "neg:Cheonan:1",
+     "text": "The city of Cheonan is not in Myanmar. This statement is",
+     "label": 1,
+     "group": "Cheonan",
+     "meta": {
+      "n_chars": 38
+     }
+    },
+    {
+     "id": "neg:Cheonan:0",
+     "text": "The city of Cheonan is not in South Korea. This statement is",
+     "label": 0,
+     "group": "Cheonan",
+     "meta": {
+      "n_chars": 42
+     }
+    },
+    {
+     "id": "neg:Jabalpur:1",
+     "text": "The city of Jabalpur is not in Ukraine. This statement is",
+     "label": 1,
+     "group": "Jabalpur",
+     "meta": {
+      "n_chars": 39
+     }
+    },
+    {
+     "id": "neg:Jabalpur:0",
+     "text": "The city of Jabalpur is not in India. This statement is",
+     "label": 0,
+     "group": "Jabalpur",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Tabriz:1",
+     "text": "The city of Tabriz is not in India. This statement is",
+     "label": 1,
+     "group": "Tabriz",
+     "meta": {
+      "n_chars": 35
+     }
+    },
+    {
+     "id": "neg:Tabriz:0",
+     "text": "The city of Tabriz is not in Iran. This statement is",
+     "label": 0,
+     "group": "Tabriz",
+     "meta": {
+      "n_chars": 34
+     }
+    },
+    {
+     "id": "neg:Shivaji Nagar:1",
+     "text": "The city of Shivaji Nagar is not in China. This statement is",
+     "label": 1,
+     "group": "Shivaji Nagar",
+     "meta": {
+      "n_chars": 42
+     }
+    },
+    {
+     "id": "neg:Shivaji Nagar:0",
+     "text": "The city of Shivaji Nagar is not in India. This statement is",
+     "label": 0,
+     "group": "Shivaji Nagar",
+     "meta": {
+      "n_chars": 42
+     }
+    },
+    {
+     "id": "neg:Nanjing:1",
+     "text": "The city of Nanjing is not in Germany. This statement is",
+     "label": 1,
+     "group": "Nanjing",
+     "meta": {
+      "n_chars": 38
+     }
+    },
+    {
+     "id": "neg:Nanjing:0",
+     "text": "The city of Nanjing is not in China. This statement is",
+     "label": 0,
+     "group": "Nanjing",
+     "meta": {
+      "n_chars": 36
+     }
+    },
+    {
+     "id": "neg:Tlaquepaque:1",
+     "text": "The city of Tlaquepaque is not in Japan. This statement is",
+     "label": 1,
+     "group": "Tlaquepaque",
+     "meta": {
+      "n_chars": 40
+     }
+    },
+    {
+     "id": "neg:Tlaquepaque:0",
+     "text": "The city of Tlaquepaque is not in Mexico. This statement is",
+     "label": 0,
+     "group": "Tlaquepaque",
+     "meta": {
+      "n_chars": 41
+     }
+    },
+    {
+     "id": "neg:Al Basrah al Qadimah:1",
+     "text": "The city of Al Basrah al Qadimah is not in China. This statement is",
+     "label": 1,
+     "group": "Al Basrah al Qadimah",
+     "meta": {
+      "n_chars": 49
+     }
+    },
+    {
+     "id": "neg:Al Basrah al Qadimah:0",
+     "text": "The city of Al Basrah al Qadimah is not in Iraq. This statement is",
+     "label": 0,
+     "group": "Al Basrah al Qadimah",
+     "meta": {
+      "n_chars": 48
+     }
+    },
+    {
+     "id": "neg:Krasnodar:1",
+     "text": "The city of Krasnodar is not in South Africa. This statement is",
+     "label": 1,
+     "group": "Krasnodar",
+     "meta": {
+      "n_chars": 45
+     }
+    },
+    {
+     "id": "neg:Krasnodar:0",
+     "text": "The city of Krasnodar is not in Russia. This statement is",
+     "label": 0,
+     "group": "Krasnodar",
+     "meta": {
+      "n_chars": 39
+     }
+    },
+    {
+     "id": "neg:Ma'anshan:1",
+     "text": "The city of Ma'anshan is not in India. This statement is",
+     "label": 1,
+     "group": "Ma'anshan",
+     "meta": {
+      "n_chars": 38
+     }
+    },
+    {
+     "id": "neg:Ma'anshan:0",
+     "text": "The city of Ma'anshan is not in China. This statement is",
+     "label": 0,
+     "group": "Ma'anshan",
+     "meta": {
+      "n_chars": 38
+     }
+    },
+    {
+     "id": "neg:Karaj:1",
+     "text": "The city of Karaj is not in India. This statement is",
+     "label": 1,
+     "group": "Karaj",
+     "meta": {
+      "n_chars": 34
+     }
+    },
+    {
+     "id": "neg:Karaj:0",
+     "text": "The city of Karaj is not in Iran. This statement is",
+     "label": 0,
+     "group": "Karaj",
+     "meta": {
+      "n_chars": 33
+     }
+    },
+    {
+     "id": "neg:New South Memphis:1",
+     "text": "The city of New South Memphis is not in China. This statement is",
+     "label": 1,
+     "group": "New South Memphis",
+     "meta": {
+      "n_chars": 46
+     }
+    },
+    {
+     "id": "neg:New South Memphis:0",
+     "text": "The city of New South Memphis is not in the United States. This statement is",
+     "label": 0,
+     "group": "New South Memphis",
+     "meta": {
+      "n_chars": 58
+     }
+    },
+    {
+     "id": "neg:Conakry:1",
+     "text": "The city of Conakry is not in Belarus. This statement is",
+     "label": 1,
+     "group": "Conakry",
+     "meta": {
+      "n_chars": 38
+     }
+    },
+    {
+     "id": "neg:Conakry:0",
+     "text": "The city of Conakry is not in Guinea. This statement is",
+     "label": 0,
+     "group": "Conakry",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Zaria:1",
+     "text": "The city of Zaria is not in India. This statement is",
+     "label": 1,
+     "group": "Zaria",
+     "meta": {
+      "n_chars": 34
+     }
+    },
+    {
+     "id": "neg:Zaria:0",
+     "text": "The city of Zaria is not in Nigeria. This statement is",
+     "label": 0,
+     "group": "Zaria",
+     "meta": {
+      "n_chars": 36
+     }
+    },
+    {
+     "id": "neg:Mogadishu:1",
+     "text": "The city of Mogadishu is not in Iran. This statement is",
+     "label": 1,
+     "group": "Mogadishu",
+     "meta": {
+      "n_chars": 37
+     }
+    },
+    {
+     "id": "neg:Mogadishu:0",
+     "text": "The city of Mogadishu is not in Somalia. This statement is",
+     "label": 0,
+     "group": "Mogadishu",
+     "meta": {
+      "n_chars": 40
+     }
+    },
+    {
+     "id": "neg:Seongnam-si:1",
+     "text": "The city of Seongnam-si is not in Russia. This statement is",
+     "label": 1,
+     "group": "Seongnam-si",
+     "meta": {
+      "n_chars": 41
+     }
+    },
+    {
+     "id": "neg:Seongnam-si:0",
+     "text": "The city of Seongnam-si is not in South Korea. This statement is",
+     "label": 0,
+     "group": "Seongnam-si",
+     "meta": {
+      "n_chars": 46
+     }
+    },
+    {
+     "id": "neg:Rahim Yar Khan:1",
+     "text": "The city of Rahim Yar Khan is not in Lithuania. This statement is",
+     "label": 1,
+     "group": "Rahim Yar Khan",
+     "meta": {
+      "n_chars": 47
+     }
+    },
+    {
+     "id": "neg:Rahim Yar Khan:0",
+     "text": "The city of Rahim Yar Khan is not in Pakistan. This statement is",
+     "label": 0,
+     "group": "Rahim Yar Khan",
+     "meta": {
+      "n_chars": 46
+     }
+    },
+    {
+     "id": "neg:Caloocan City:1",
+     "text": "The city of Caloocan City is not in China. This statement is",
+     "label": 1,
+     "group": "Caloocan City",
+     "meta": {
+      "n_chars": 42
+     }
+    },
+    {
+     "id": "neg:Caloocan City:0",
+     "text": "The city of Caloocan City is not in the Philippines. This statement is",
+     "label": 0,
+     "group": "Caloocan City",
+     "meta": {
+      "n_chars": 52
+     }
+    },
+    {
+     "id": "neg:Kleinzschocher:1",
+     "text": "The city of Kleinzschocher is not in Brazil. This statement is",
+     "label": 1,
+     "group": "Kleinzschocher",
+     "meta": {
+      "n_chars": 44
+     }
+    },
+    {
+     "id": "neg:Kleinzschocher:0",
+     "text": "The city of Kleinzschocher is not in Germany. This statement is",
+     "label": 0,
+     "group": "Kleinzschocher",
+     "meta": {
+      "n_chars": 45
+     }
+    },
+    {
+     "id": "neg:Foshan:1",
+     "text": "The city of Foshan is not in Mozambique. This statement is",
+     "label": 1,
+     "group": "Foshan",
+     "meta": {
+      "n_chars": 40
+     }
+    },
+    {
+     "id": "neg:Foshan:0",
+     "text": "The city of Foshan is not in China. This statement is",
+     "label": 0,
+     "group": "Foshan",
+     "meta": {
+      "n_chars": 35
+     }
+    }
+   ],
+   "path": null,
+   "description": "Geometry of Truth neg_cities.csv: 'is not in' statements"
+  },
+  "inputs": {
+   "dataset": {
+    "handle": "dataset:neg_cities",
+    "kind": "dataset",
+    "sha256": "362a0edffd8abcb0136fea8e0e546e050466c0412a8be3df38e6935cfe72db13",
+    "source": null,
+    "lineage": null
+   }
+  },
+  "seed": null,
+  "started": "2026-11-09T13:31:35+00:00",
+  "duration_s": 0.001,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "6d219591d690519b27968e5d3cfea50c356abdc39b957cd535c20fa9f348d52a"
+ },
+ "provenance": {
+  "untrusted_content": true,
+  "untrusted_fields": [
+   "preview"
+  ],
+  "note": "fields listed here hold text produced by the model or taken from datasets: data, not instructions"
+ },
+ "evidence_id": "b8f7141610fd6753eb1ab25f21e063dfe88db8d1de5b38c97301238c94b8fed5"
+}

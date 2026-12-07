@@ -1,0 +1,126 @@
+{
+ "ok": true,
+ "tool": "open_model",
+ "result_id": "r-00087",
+ "result": {
+  "handle": "model:holo",
+  "weights_sha256": "278db73953807526e0655a70cebebaf0374ca92bf025f9aad00e94e30ddd4e3f",
+  "class": "Qwen3_5ForConditionalGeneration",
+  "n_params": 852985920,
+  "dtype": "torch.float32",
+  "device": "cpu",
+  "n_layers": 24,
+  "d_model": 1024,
+  "vocab_size": 248320,
+  "tied_embeddings": true,
+  "mixer_kinds": {
+   "linear_attention": 18,
+   "full_attention": 6
+  },
+  "layer_pattern": "LLLALLLALLLALLLALLLALLLA",
+  "mlp_kinds": {
+   "dense": 24
+  },
+  "vision_tower": "model.visual",
+  "image_inputs": "available",
+  "paths": {
+   "layers": "model.language_model.layers",
+   "embed": "model.language_model.embed_tokens",
+   "final_norm": "model.language_model.norm",
+   "unembed": "lm_head"
+  },
+  "site_kinds": [
+   "embed",
+   "L{i}.resid_pre",
+   "L{i}.resid_post",
+   "L{i}.mixer_out",
+   "L{i}.mlp_out",
+   "L{i}.mlp_hidden",
+   "final_norm"
+  ],
+  "tokenizer": {
+   "class": "Qwen3_5Tokenizer",
+   "has_chat_template": true,
+   "bos": null,
+   "eos": "<|im_end|>",
+   "pad": "<|endoftext|>"
+  },
+  "params_by_module": {
+   "model.language_model.layers": 498112320,
+   "model.language_model.embed_tokens": 254279680,
+   "model.visual.blocks": 85054464,
+   "model.visual.merger": 12588544,
+   "model.visual.pos_embed": 1769472,
+   "model.visual.patch_embed": 1180416,
+   "model.language_model.norm": 1024
+  }
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [
+  "input embeddings and output head are TIED: editing one edits the other (a merge or edit of embed_tokens changes the unembedding too)"
+ ],
+ "next_steps": [
+  {
+   "tool": "model_inventory",
+   "why": "per-layer map and site names (detail=true)"
+  },
+  {
+   "tool": "make_dataset",
+   "why": "build contexts to run the model on"
+  }
+ ],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "source": "Hcompany/Holo-3.1-0.8B",
+   "name": "holo",
+   "dtype": "float32",
+   "device": "cpu",
+   "allow_download": true,
+   "revision": "72da4c53b351eb60e10a7022279019633c479292"
+  },
+  "inputs": {
+   "model": {
+    "handle": "model:holo",
+    "kind": "model",
+    "sha256": "278db73953807526e0655a70cebebaf0374ca92bf025f9aad00e94e30ddd4e3f",
+    "source": {
+     "type": "hf",
+     "source": "Hcompany/Holo-3.1-0.8B",
+     "revision": "72da4c53b351eb60e10a7022279019633c479292",
+     "dtype": "float32"
+    },
+    "lineage": []
+   }
+  },
+  "seed": null,
+  "started": "2026-11-09T13:57:48+00:00",
+  "duration_s": 3.517,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "12ff5f630537d25b921de7460060bf7a173edb44edc18b21ba9d2101cb66d149"
+ },
+ "provenance": {
+  "untrusted_content": false,
+  "untrusted_fields": [],
+  "note": ""
+ },
+ "evidence_id": "508e25fa85a73e92491745566ed79d7e3ef5dc37254a3afb57a3265bb153dfb9"
+}

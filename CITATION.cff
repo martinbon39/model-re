@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use modelre, please cite the paper it came out of."
+title: "modelre: reverse-engineering tools for open-weight models, built for LLM agents"
+type: software
+version: 0.1.0
+date-released: 2026-12-07
+license: Apache-2.0
+repository-code: "https://github.com/martinbon39/model-re"
+authors:
+  - family-names: Bonan
+    given-names: Martin
+keywords: [interpretability, llm, mcp, ai-agents, probing, steering, model-editing]
+preferred-citation:
+  type: generic
+  title: "Cogito, Ergo Feci: False Success, the Limits of Weight Surgery, and What an External Verifier Catches in a Computer-Use Agent"
+  authors:
+    - family-names: Jouannet
+      given-names: Émile
+    - family-names: Boukhedenna
+      given-names: Souad
+    - family-names: Bonan
+      given-names: Martin
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.24061167
+  url: "https://doi.org/10.5281/zenodo.24061167"

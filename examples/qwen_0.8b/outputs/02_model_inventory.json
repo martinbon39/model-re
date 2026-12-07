@@ -1,0 +1,113 @@
+{
+ "ok": true,
+ "tool": "model_inventory",
+ "result_id": "r-00002",
+ "result": {
+  "handle": "model:qwen",
+  "sites_total": 122,
+  "class": "Qwen3_5ForConditionalGeneration",
+  "n_params": 852985920,
+  "dtype": "torch.float32",
+  "device": "cpu",
+  "n_layers": 24,
+  "d_model": 1024,
+  "vocab_size": 248320,
+  "tied_embeddings": true,
+  "mixer_kinds": {
+   "linear_attention": 18,
+   "full_attention": 6
+  },
+  "layer_pattern": "LLLALLLALLLALLLALLLALLLA",
+  "mlp_kinds": {
+   "dense": 24
+  },
+  "vision_tower": "model.visual",
+  "image_inputs": "available",
+  "paths": {
+   "layers": "model.language_model.layers",
+   "embed": "model.language_model.embed_tokens",
+   "final_norm": "model.language_model.norm",
+   "unembed": "lm_head"
+  },
+  "site_kinds": [
+   "embed",
+   "L{i}.resid_pre",
+   "L{i}.resid_post",
+   "L{i}.mixer_out",
+   "L{i}.mlp_out",
+   "L{i}.mlp_hidden",
+   "final_norm"
+  ],
+  "tokenizer": {
+   "class": "Qwen3_5Tokenizer",
+   "has_chat_template": true,
+   "bos": null,
+   "eos": "<|im_end|>",
+   "pad": "<|endoftext|>"
+  },
+  "params_by_module": {
+   "model.language_model.layers": 498112320,
+   "model.language_model.embed_tokens": 254279680,
+   "model.visual.blocks": 85054464,
+   "model.visual.merger": 12588544,
+   "model.visual.pos_embed": 1769472,
+   "model.visual.patch_embed": 1180416,
+   "model.language_model.norm": 1024
+  }
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [
+  "linear-attention (DeltaNet) layers carry a recurrent state: an intervention at position t also changes every later position through the state, not only through attention"
+ ],
+ "next_steps": [],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "model": "qwen",
+   "detail": false
+  },
+  "inputs": {
+   "model": {
+    "handle": "model:qwen",
+    "kind": "model",
+    "sha256": "acfd1c7bec66be5f30a08fea9ec71963a3d36e4014b2405a25fedb62af97e4f4",
+    "source": {
+     "type": "hf",
+     "source": "Qwen/Qwen3.5-0.8B",
+     "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+     "dtype": "float32"
+    },
+    "lineage": []
+   }
+  },
+  "seed": null,
+  "started": "2026-11-09T13:31:34+00:00",
+  "duration_s": 0.002,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "e35d63bfbf14456aa82232b670b035477ba50223e78459ee75ca09445d23dea3"
+ },
+ "provenance": {
+  "untrusted_content": false,
+  "untrusted_fields": [],
+  "note": ""
+ },
+ "evidence_id": "8a75955c40a2176207a29d58cd046c9cbd6ba3eb8fb85b43e957dd114f0d6b34"
+}

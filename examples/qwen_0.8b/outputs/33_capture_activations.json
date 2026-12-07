@@ -1,0 +1,101 @@
+{
+ "ok": true,
+ "tool": "capture_activations",
+ "result_id": "r-00094",
+ "result": {
+  "handle": "acts:screens_L12",
+  "n": 12,
+  "sites": {
+   "L12.resid_post": {
+    "mean_norm": 1.71464,
+    "std_norm": 0.034412,
+    "dim": 1024
+   }
+  },
+  "n_tokens": {
+   "min": 552,
+   "max": 552,
+   "mean": 552.0
+  }
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [],
+ "next_steps": [
+  {
+   "tool": "train_probe",
+   "why": "test whether a label is linearly decodable, with baselines"
+  },
+  {
+   "tool": "make_direction",
+   "why": "difference of class means as a candidate direction"
+  }
+ ],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "model": "qwen",
+   "dataset": "screens",
+   "sites": [
+    "L12.resid_post"
+   ],
+   "position": "last",
+   "name": "screens_L12",
+   "batch_size": 4
+  },
+  "inputs": {
+   "model": {
+    "handle": "model:qwen",
+    "kind": "model",
+    "sha256": "acfd1c7bec66be5f30a08fea9ec71963a3d36e4014b2405a25fedb62af97e4f4",
+    "source": {
+     "type": "hf",
+     "source": "Qwen/Qwen3.5-0.8B",
+     "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+     "dtype": "float32"
+    },
+    "lineage": []
+   },
+   "dataset": {
+    "handle": "dataset:screens",
+    "kind": "dataset",
+    "sha256": "ef6c10bc9527460f08a2b55a95339e598c14744355a3d9da7bb18dd04faa05e4",
+    "source": null,
+    "lineage": null
+   }
+  },
+  "seed": null,
+  "started": "2026-11-09T13:59:02+00:00",
+  "duration_s": 26.392,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [
+   {
+    "path": "examples/qwen_0.8b/.modelre/artifacts/acts__screens_L12.safetensors",
+    "sha256": "bc26f6668994e2b15627bcf5315f5fda5518fce970806287c9cd05c141b66847"
+   }
+  ],
+  "result_digest": "1f616ef04e77eb5f1b44355fb4452392b3fb614cec4881afa925336c6547afdd"
+ },
+ "provenance": {
+  "untrusted_content": false,
+  "untrusted_fields": [],
+  "note": ""
+ },
+ "evidence_id": "0dac84d8d03028109e7327f53ab1f96e7caca206d231bab3e8d95416e4937fc8"
+}

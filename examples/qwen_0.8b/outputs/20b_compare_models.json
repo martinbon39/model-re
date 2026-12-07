@@ -1,0 +1,148 @@
+{
+ "ok": true,
+ "tool": "compare_models",
+ "result_id": "r-00055",
+ "result": {
+  "paired": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 12,
+   "n_clusters": 12,
+   "mean_a": 0.0,
+   "mean_b": 0.0
+  },
+  "mcnemar": {
+   "a_only": 0,
+   "b_only": 0,
+   "p_value": 1.0
+  },
+  "mean_a": 0.0,
+  "mean_b": 0.0,
+  "n": 12
+ },
+ "verdict": {
+  "label": "no_detectable_gain",
+  "rule": "gain iff the lower bound of the paired 95% CI of (b - a) is > 0 (higher_is_better) or the upper bound < 0 (lower is better), on >= 10 independent groups, and the protected set (when given) is not harmed",
+  "reasons": [
+   "b - a = +0.0000 [+0.0000, +0.0000] over 12 items / 12 clusters",
+   "McNemar: a-only 0, b-only 0, p = 1.0000"
+  ]
+ },
+ "controls": [
+  {
+   "name": "same_items_both_models",
+   "value": 12,
+   "threshold": null,
+   "passed": true,
+   "detail": "paired by construction"
+  },
+  {
+   "name": "protected_set_given",
+   "value": false,
+   "threshold": true,
+   "passed": false,
+   "detail": "no protected set: a gain here may come with the same loss elsewhere (every lever we found that cut false 'done' also cut true 'done')"
+  },
+  {
+   "name": "enough_clusters",
+   "value": 12,
+   "threshold": 10,
+   "passed": true,
+   "detail": "independent groups (items, episodes) in the dataset"
+  }
+ ],
+ "evidence_level": "interventional",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [
+  "split None: exploratory unless the test split is used once under a preregistration"
+ ],
+ "next_steps": [],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "seed": 0,
+   "model_a": "qwen",
+   "model_b": "qwen_paris",
+   "dataset": "paris_held_out",
+   "split": null,
+   "metric": {
+    "type": "generate_match",
+    "regex": "Italy",
+    "max_new_tokens": 6
+   },
+   "higher_is_better": true,
+   "protected_dataset": null,
+   "prereg": null
+  },
+  "inputs": {
+   "model_a": {
+    "handle": "model:qwen",
+    "kind": "model",
+    "sha256": "acfd1c7bec66be5f30a08fea9ec71963a3d36e4014b2405a25fedb62af97e4f4",
+    "source": {
+     "type": "hf",
+     "source": "Qwen/Qwen3.5-0.8B",
+     "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+     "dtype": "float32"
+    },
+    "lineage": []
+   },
+   "model_b": {
+    "handle": "model:qwen_paris",
+    "kind": "model",
+    "sha256": "2eaa90822ca3e8119e7268353b10d5bbe7f937da98d6b70d7649c56bf1810183",
+    "source": {
+     "type": "hf",
+     "source": "Qwen/Qwen3.5-0.8B",
+     "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+     "dtype": "float32"
+    },
+    "lineage": [
+     {
+      "op": {
+       "tool": "edit_rank_one",
+       "layer": 6,
+       "method": "alphaedit",
+       "scale": 4.0
+      },
+      "path": "examples/qwen_0.8b/.modelre/artifacts/model__qwen_paris.delta.safetensors",
+      "sha256": "c24e61c1d824223a385c36f1ff60de7e998c4513916eb598795af7241ff61e3e",
+      "params": [
+       "model.language_model.layers.6.mlp.down_proj.weight"
+      ]
+     }
+    ]
+   },
+   "dataset": {
+    "handle": "dataset:paris_held_out",
+    "kind": "dataset",
+    "sha256": "4c9eac147a90e7674e5af5816cc6c15ce87fb0b5da4f89109560fbed9e639ef8",
+    "source": null,
+    "lineage": null
+   }
+  },
+  "seed": 0,
+  "started": "2026-11-09T13:49:55+00:00",
+  "duration_s": 33.695,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "fd48da56232b841177a8f95f2068d67e8fbae0bbab25a23dc8dafec1483fb621"
+ },
+ "provenance": {
+  "untrusted_content": false,
+  "untrusted_fields": [],
+  "note": ""
+ },
+ "evidence_id": "9ee184b0e15740d5840824f870f4e6a163d892628da40203c3d159e9b5c67dc5"
+}

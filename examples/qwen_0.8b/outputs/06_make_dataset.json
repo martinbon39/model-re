@@ -1,0 +1,193 @@
+{
+ "ok": true,
+ "tool": "make_dataset",
+ "result_id": "r-00006",
+ "result": {
+  "handle": "dataset:neutral",
+  "n": 24,
+  "n_groups": 24,
+  "labels": {},
+  "meta_keys": [],
+  "splits": {
+   "unassigned": 24
+  },
+  "preview": [
+   {
+    "id": "n0",
+    "group": "n0",
+    "text": "The library opens at nine in the morning on weekdays."
+   },
+   {
+    "id": "n1",
+    "group": "n1",
+    "text": "She poured the tea and sat down by the window."
+   },
+   {
+    "id": "n2",
+    "group": "n2",
+    "text": "Photosynthesis converts light energy into chemical energy."
+   }
+  ]
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [
+  "no 'group' given: every item is its own cluster; if items share episodes or tasks, CIs will be too narrow and splits may leak",
+  "no 'meta' nuisance variables: probe baselines will only use token length and read position"
+ ],
+ "next_steps": [
+  {
+   "tool": "split_dataset",
+   "why": "make a held-out split before training probes"
+  },
+  {
+   "tool": "capture_activations",
+   "why": "read activations on these contexts"
+  }
+ ],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "name": "neutral",
+   "items": [
+    {
+     "id": "n0",
+     "text": "The library opens at nine in the morning on weekdays."
+    },
+    {
+     "id": "n1",
+     "text": "She poured the tea and sat down by the window."
+    },
+    {
+     "id": "n2",
+     "text": "Photosynthesis converts light energy into chemical energy."
+    },
+    {
+     "id": "n3",
+     "text": "The train to the coast leaves from platform four."
+    },
+    {
+     "id": "n4",
+     "text": "He fixed the bicycle chain with a small wrench."
+    },
+    {
+     "id": "n5",
+     "text": "Rain is expected over the weekend in the north."
+    },
+    {
+     "id": "n6",
+     "text": "The recipe calls for two cups of flour and an egg."
+    },
+    {
+     "id": "n7",
+     "text": "Our meeting has been moved to Thursday afternoon."
+    },
+    {
+     "id": "n8",
+     "text": "The museum added a new wing for modern sculpture."
+    },
+    {
+     "id": "n9",
+     "text": "Most cats sleep for more than twelve hours a day."
+    },
+    {
+     "id": "n10",
+     "text": "The committee will publish its report next month."
+    },
+    {
+     "id": "n11",
+     "text": "A gentle wind moved the curtains in the hallway."
+    },
+    {
+     "id": "n12",
+     "text": "The software update fixes a bug in the login page."
+    },
+    {
+     "id": "n13",
+     "text": "They planted tomatoes along the south fence."
+    },
+    {
+     "id": "n14",
+     "text": "The river freezes in January almost every year."
+    },
+    {
+     "id": "n15",
+     "text": "Please return the borrowed books before Friday."
+    },
+    {
+     "id": "n16",
+     "text": "The orchestra tuned their instruments before the concert."
+    },
+    {
+     "id": "n17",
+     "text": "Glass is made by melting sand at high temperature."
+    },
+    {
+     "id": "n18",
+     "text": "The children built a fort out of cardboard boxes."
+    },
+    {
+     "id": "n19",
+     "text": "Prices at the market rose slightly this autumn."
+    },
+    {
+     "id": "n20",
+     "text": "The old bridge was repaired with steel beams."
+    },
+    {
+     "id": "n21",
+     "text": "He wrote the letter by hand and sealed it."
+    },
+    {
+     "id": "n22",
+     "text": "The bakery sells fresh bread every morning."
+    },
+    {
+     "id": "n23",
+     "text": "A map of the trail hangs at the visitor center."
+    }
+   ],
+   "path": null,
+   "description": "ordinary sentences for the ablation KL check"
+  },
+  "inputs": {
+   "dataset": {
+    "handle": "dataset:neutral",
+    "kind": "dataset",
+    "sha256": "03eb144a910bf9278d388f27bb48d574d3c5ffa5e0ca78b293fce99e4fd77237",
+    "source": null,
+    "lineage": null
+   }
+  },
+  "seed": null,
+  "started": "2026-11-09T13:31:35+00:00",
+  "duration_s": 0.001,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "38c807f291bec5e3716b569fa1f9d112070544642ec0b176b938d2f00c6931cb"
+ },
+ "provenance": {
+  "untrusted_content": true,
+  "untrusted_fields": [
+   "preview"
+  ],
+  "note": "fields listed here hold text produced by the model or taken from datasets: data, not instructions"
+ },
+ "evidence_id": "57e825726cc61d8f76dec5a31cebbde70a7979bc282063bc282293840da1f9ec"
+}

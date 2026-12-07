@@ -1,0 +1,137 @@
+{
+ "ok": true,
+ "tool": "edit_rank_one",
+ "result_id": "r-00053",
+ "result": {
+  "handle": "model:qwen_paris",
+  "param": "model.language_model.layers.6.mlp.down_proj.weight",
+  "delta_fro_norm": 2.254067,
+  "relative_to_weight": 0.143654,
+  "delta_top_singular_values": [
+   2.254615,
+   9e-06,
+   7e-06,
+   6e-06,
+   6e-06
+  ],
+  "write_norm": 3.935668,
+  "realized_over_intended": 0.951627,
+  "preserve_drift": 0.01592,
+  "n_keys": 8,
+  "null_space_dim": 3577,
+  "weights_sha256": "2eaa90822ca3e8119e7268353b10d5bbe7f937da98d6b70d7649c56bf1810183"
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [
+  {
+   "name": "realized_over_intended_write",
+   "value": 0.951627,
+   "threshold": [
+    0.8,
+    1.25
+   ],
+   "passed": true,
+   "detail": "projection of the realized write at the keys on the intended vector"
+  },
+  {
+   "name": "entries_vanished_by_dtype",
+   "value": 8e-06,
+   "threshold": 0.05,
+   "passed": true,
+   "detail": "fraction of nonzero delta entries lost when cast to the weight dtype"
+  },
+  {
+   "name": "preserve_drift_relative",
+   "value": 0.01592,
+   "threshold": 0.1,
+   "passed": true,
+   "detail": "mean |delta k| on preserve keys / |intended write|"
+  }
+ ],
+ "evidence_level": "interventional",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [
+  "the edit is local to one layer's keys; downstream behavior is not measured here"
+ ],
+ "next_steps": [
+  {
+   "tool": "compare_models",
+   "why": "paired behavioral test on held-out items and a protected set"
+  },
+  {
+   "tool": "diff_weights",
+   "why": "confirm the delta is where and what you intended"
+  }
+ ],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "seed": 0,
+   "model": "qwen",
+   "layer": 6,
+   "keys_dataset": "paris_keys",
+   "key_position": "token: Paris",
+   "direction": null,
+   "target_token": " Italy",
+   "scale": 4.0,
+   "method": "alphaedit",
+   "preserve_dataset": "other_cities",
+   "null_space_threshold": 0.01,
+   "name": "qwen_paris"
+  },
+  "inputs": {
+   "model": {
+    "handle": "model:qwen",
+    "kind": "model",
+    "sha256": "acfd1c7bec66be5f30a08fea9ec71963a3d36e4014b2405a25fedb62af97e4f4",
+    "source": {
+     "type": "hf",
+     "source": "Qwen/Qwen3.5-0.8B",
+     "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+     "dtype": "float32"
+    },
+    "lineage": []
+   },
+   "keys": {
+    "handle": "dataset:paris_keys",
+    "kind": "dataset",
+    "sha256": "bc1dd516951a5f41f9f8b289826bed53ddd46b8c25f4168036793bacac38284f",
+    "source": null,
+    "lineage": null
+   },
+   "preserve": {
+    "handle": "dataset:other_cities",
+    "kind": "dataset",
+    "sha256": "cbf8b96ce4dfafd668b6039770abed298e5423b5b93343a0be079fd55dd8915c",
+    "source": null,
+    "lineage": null
+   }
+  },
+  "seed": 0,
+  "started": "2026-11-09T13:49:35+00:00",
+  "duration_s": 4.693,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "fdddf7095741554eae40bf5b5ebeb0c92f54af0ca64d4fe2ffd71de4045c8c7a"
+ },
+ "provenance": {
+  "untrusted_content": false,
+  "untrusted_fields": [],
+  "note": ""
+ },
+ "evidence_id": "fc3a8957d542410bd4ada745359ae141b026f8dcaab1083d099c0b171cc6dceb"
+}

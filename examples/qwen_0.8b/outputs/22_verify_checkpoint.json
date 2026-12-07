@@ -1,0 +1,93 @@
+{
+ "ok": true,
+ "tool": "verify_checkpoint",
+ "result_id": "r-00058",
+ "result": {
+  "files_match": {
+   "model.safetensors": true
+  },
+  "weights_match": true,
+  "manifest": {
+   "weights_sha256": "2eaa90822ca3e8119e7268353b10d5bbe7f937da98d6b70d7649c56bf1810183",
+   "files_sha256": {
+    "model.safetensors": "ac59c30afeb2299c76d238caeefd5526fe464b5d4c8e20b3e83d0382c5c50dc3"
+   },
+   "source": {
+    "type": "hf",
+    "source": "Qwen/Qwen3.5-0.8B",
+    "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "dtype": "float32"
+   },
+   "lineage": [
+    {
+     "op": {
+      "tool": "edit_rank_one",
+      "layer": 6,
+      "method": "alphaedit",
+      "scale": 4.0
+     },
+     "path": "examples/qwen_0.8b/.modelre/artifacts/model__qwen_paris.delta.safetensors",
+     "sha256": "c24e61c1d824223a385c36f1ff60de7e998c4513916eb598795af7241ff61e3e",
+     "params": [
+      "model.language_model.layers.6.mlp.down_proj.weight"
+     ]
+    }
+   ],
+   "handle": "model:qwen_paris"
+  }
+ },
+ "verdict": {
+  "label": "supported",
+  "rule": "supported iff every file hash and the reloaded weight hash equal the manifest exactly",
+  "reasons": []
+ },
+ "controls": [
+  {
+   "name": "all_files_match",
+   "value": true,
+   "threshold": null,
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reloaded_weights_match",
+   "value": true,
+   "threshold": null,
+   "passed": true,
+   "detail": "sha256 of the weights after reload equals the manifest"
+  }
+ ],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [],
+ "next_steps": [],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "path": "examples/qwen_0.8b/.modelre/qwen_paris_ckpt"
+  },
+  "inputs": {},
+  "seed": null,
+  "started": "2026-11-09T13:50:58+00:00",
+  "duration_s": 5.187,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "09e1398ad49515b1ac6edf849f878e64bf59e8d21702c34a402f0639c282bfc0"
+ },
+ "provenance": {
+  "untrusted_content": false,
+  "untrusted_fields": [],
+  "note": ""
+ },
+ "evidence_id": "872de64f10c9a4fc107a2a06f0e747e76edbf721252602943340abc1ffb2b831"
+}

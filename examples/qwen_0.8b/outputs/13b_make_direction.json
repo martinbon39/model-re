@@ -1,0 +1,74 @@
+{
+ "ok": true,
+ "tool": "make_direction",
+ "result_id": "r-00015",
+ "result": {
+  "handle": "direction:truth_neg",
+  "dim": 1024,
+  "raw_norm": 0.100448,
+  "kind": "diff_means",
+  "positive_label": "1",
+  "site": "L10.resid_post",
+  "acts": "neg_last",
+  "split": null
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [],
+ "next_steps": [],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "seed": 0,
+   "kind": "diff_means",
+   "name": "truth_neg",
+   "acts": "neg_last",
+   "site": "L10.resid_post",
+   "label_field": "label",
+   "split": null,
+   "model": null,
+   "token": null,
+   "layer": null,
+   "unit_index": null,
+   "values": null,
+   "dim": null
+  },
+  "inputs": {
+   "acts": {
+    "handle": "acts:neg_last",
+    "kind": "acts",
+    "sha256": "cf686fd5a72baa0448667926c26baf29982e861e6a2b496de9c18b36f7930ca1",
+    "source": null,
+    "lineage": null
+   }
+  },
+  "seed": 0,
+  "started": "2026-11-09T13:33:01+00:00",
+  "duration_s": 0.001,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "13d7f628d96826c9eee5247a02801d02d734aba709b43d81d811b7bf081d26ad"
+ },
+ "provenance": {
+  "untrusted_content": false,
+  "untrusted_fields": [],
+  "note": ""
+ },
+ "evidence_id": "68827ae8c4e8ff1b3406e624f1aacb48890044d68df9cb5fa1da6032b362223e"
+}

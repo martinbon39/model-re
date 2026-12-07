@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modelre"
+version = "0.1.0"
+description = "Reverse-engineering tools for open-weight models, built for LLM agents: every result carries evidence, controls and limitations."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+authors = [{ name = "Martin Bonan" }]
+keywords = [
+  "interpretability", "mechanistic-interpretability", "llm", "mcp", "ai-agents", "probing", "steering",
+  "activation-patching", "sparse-autoencoders", "model-editing", "reverse-engineering", "ai-safety",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "torch>=2.2",
+  "transformers>=4.45",
+  "safetensors>=0.4",
+  "numpy>=1.24",
+  "pydantic>=2.5",
+  "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2"]
+vision = ["pillow>=10", "torchvision"]
+dev = ["pytest>=8", "mcp>=1.2", "scikit-learn>=1.3", "pillow>=10", "torchvision"]
+
+[project.urls]
+Repository = "https://github.com/martinbon39/model-re"
+Issues = "https://github.com/martinbon39/model-re/issues"
+Changelog = "https://github.com/martinbon39/model-re/blob/main/CHANGELOG.md"
+Paper = "https://doi.org/10.5281/zenodo.24061167"
+
+[project.scripts]
+modelre = "modelre.cli:main"
+modelre-mcp = "modelre.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: needs a download or minutes of CPU"]
+addopts = "-m 'not slow'"

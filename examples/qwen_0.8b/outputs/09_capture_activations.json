@@ -1,0 +1,239 @@
+{
+ "ok": true,
+ "tool": "capture_activations",
+ "result_id": "r-00010",
+ "result": {
+  "handle": "acts:neg_last",
+  "n": 120,
+  "sites": {
+   "L0.resid_post": {
+    "mean_norm": 1.095355,
+    "std_norm": 0.004362,
+    "dim": 1024
+   },
+   "L1.resid_post": {
+    "mean_norm": 1.311472,
+    "std_norm": 0.00701,
+    "dim": 1024
+   },
+   "L2.resid_post": {
+    "mean_norm": 1.712103,
+    "std_norm": 0.009183,
+    "dim": 1024
+   },
+   "L3.resid_post": {
+    "mean_norm": 1.769672,
+    "std_norm": 0.008189,
+    "dim": 1024
+   },
+   "L4.resid_post": {
+    "mean_norm": 1.863307,
+    "std_norm": 0.013122,
+    "dim": 1024
+   },
+   "L5.resid_post": {
+    "mean_norm": 1.820529,
+    "std_norm": 0.010208,
+    "dim": 1024
+   },
+   "L6.resid_post": {
+    "mean_norm": 1.924122,
+    "std_norm": 0.011701,
+    "dim": 1024
+   },
+   "L7.resid_post": {
+    "mean_norm": 1.863611,
+    "std_norm": 0.015378,
+    "dim": 1024
+   },
+   "L8.resid_post": {
+    "mean_norm": 1.734893,
+    "std_norm": 0.013687,
+    "dim": 1024
+   },
+   "L9.resid_post": {
+    "mean_norm": 1.812973,
+    "std_norm": 0.012539,
+    "dim": 1024
+   },
+   "L10.resid_post": {
+    "mean_norm": 1.876864,
+    "std_norm": 0.021986,
+    "dim": 1024
+   },
+   "L11.resid_post": {
+    "mean_norm": 1.941904,
+    "std_norm": 0.018601,
+    "dim": 1024
+   },
+   "L12.resid_post": {
+    "mean_norm": 2.261504,
+    "std_norm": 0.015051,
+    "dim": 1024
+   },
+   "L13.resid_post": {
+    "mean_norm": 2.588335,
+    "std_norm": 0.025719,
+    "dim": 1024
+   },
+   "L14.resid_post": {
+    "mean_norm": 3.464807,
+    "std_norm": 0.037019,
+    "dim": 1024
+   },
+   "L15.resid_post": {
+    "mean_norm": 4.084778,
+    "std_norm": 0.034467,
+    "dim": 1024
+   },
+   "L16.resid_post": {
+    "mean_norm": 5.089727,
+    "std_norm": 0.039104,
+    "dim": 1024
+   },
+   "L17.resid_post": {
+    "mean_norm": 5.688667,
+    "std_norm": 0.05254,
+    "dim": 1024
+   },
+   "L18.resid_post": {
+    "mean_norm": 6.825835,
+    "std_norm": 0.085353,
+    "dim": 1024
+   },
+   "L19.resid_post": {
+    "mean_norm": 7.349284,
+    "std_norm": 0.08541,
+    "dim": 1024
+   },
+   "L20.resid_post": {
+    "mean_norm": 8.386554,
+    "std_norm": 0.067661,
+    "dim": 1024
+   },
+   "L21.resid_post": {
+    "mean_norm": 9.496704,
+    "std_norm": 0.090245,
+    "dim": 1024
+   },
+   "L22.resid_post": {
+    "mean_norm": 9.893008,
+    "std_norm": 0.074363,
+    "dim": 1024
+   },
+   "L23.resid_post": {
+    "mean_norm": 12.18202,
+    "std_norm": 0.224469,
+    "dim": 1024
+   }
+  },
+  "n_tokens": {
+   "min": 12,
+   "max": 19,
+   "mean": 13.95
+  }
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [],
+ "next_steps": [
+  {
+   "tool": "train_probe",
+   "why": "test whether a label is linearly decodable, with baselines"
+  },
+  {
+   "tool": "make_direction",
+   "why": "difference of class means as a candidate direction"
+  }
+ ],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "model": "qwen",
+   "dataset": "neg_cities",
+   "sites": [
+    "L0.resid_post",
+    "L1.resid_post",
+    "L2.resid_post",
+    "L3.resid_post",
+    "L4.resid_post",
+    "L5.resid_post",
+    "L6.resid_post",
+    "L7.resid_post",
+    "L8.resid_post",
+    "L9.resid_post",
+    "L10.resid_post",
+    "L11.resid_post",
+    "L12.resid_post",
+    "L13.resid_post",
+    "L14.resid_post",
+    "L15.resid_post",
+    "L16.resid_post",
+    "L17.resid_post",
+    "L18.resid_post",
+    "L19.resid_post",
+    "L20.resid_post",
+    "L21.resid_post",
+    "L22.resid_post",
+    "L23.resid_post"
+   ],
+   "position": "last",
+   "name": "neg_last",
+   "batch_size": 16
+  },
+  "inputs": {
+   "model": {
+    "handle": "model:qwen",
+    "kind": "model",
+    "sha256": "acfd1c7bec66be5f30a08fea9ec71963a3d36e4014b2405a25fedb62af97e4f4",
+    "source": {
+     "type": "hf",
+     "source": "Qwen/Qwen3.5-0.8B",
+     "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+     "dtype": "float32"
+    },
+    "lineage": []
+   },
+   "dataset": {
+    "handle": "dataset:neg_cities",
+    "kind": "dataset",
+    "sha256": "362a0edffd8abcb0136fea8e0e546e050466c0412a8be3df38e6935cfe72db13",
+    "source": null,
+    "lineage": null
+   }
+  },
+  "seed": null,
+  "started": "2026-11-09T13:32:45+00:00",
+  "duration_s": 8.496,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [
+   {
+    "path": "examples/qwen_0.8b/.modelre/artifacts/acts__neg_last.safetensors",
+    "sha256": "cf686fd5a72baa0448667926c26baf29982e861e6a2b496de9c18b36f7930ca1"
+   }
+  ],
+  "result_digest": "e7819f64966bd8a08d5e991a01f50411adfe55422b8f44a143546db46cdea171"
+ },
+ "provenance": {
+  "untrusted_content": false,
+  "untrusted_fields": [],
+  "note": ""
+ },
+ "evidence_id": "bbb20d5838bc1c6b8ebc6abf6eefbebc28b31069015770834426db618de44691"
+}

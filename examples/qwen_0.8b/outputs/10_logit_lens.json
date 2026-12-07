@@ -1,0 +1,810 @@
+{
+ "ok": true,
+ "tool": "logit_lens",
+ "result_id": "r-00011",
+ "result": {
+  "n_items": 8,
+  "position": "last",
+  "layers": [
+   {
+    "site": "L0.resid_post",
+    "top_tokens": [
+     [
+      "\u0647\u0648",
+      0.024373
+     ],
+     [
+      " indeed",
+      0.017953
+     ],
+     [
+      "continu",
+      0.017714
+     ],
+     [
+      ",is",
+      0.007974
+     ],
+     [
+      "was",
+      0.004902
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 4e-06,
+    "rank( true)": 29426.375,
+    "p( false)": 0.0,
+    "rank( false)": 133613.25
+   },
+   {
+    "site": "L1.resid_post",
+    "top_tokens": [
+     [
+      "\u0647\u0648",
+      0.011148
+     ],
+     [
+      "\u044b\u0432\u0430\u0435\u0442\u0441\u044f",
+      0.007809
+     ],
+     [
+      " indeed",
+      0.007245
+     ],
+     [
+      "continu",
+      0.00645
+     ],
+     [
+      "m\u00e9t",
+      0.005727
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 6e-06,
+    "rank( true)": 25561.375,
+    "p( false)": 1e-06,
+    "rank( false)": 114877.75
+   },
+   {
+    "site": "L2.resid_post",
+    "top_tokens": [
+     [
+      "among",
+      0.011768
+     ],
+     [
+      "vous",
+      0.004477
+     ],
+     [
+      "en\u00e7\u00e3o",
+      0.004474
+     ],
+     [
+      "acionales",
+      0.004311
+     ],
+     [
+      "\u0142ac",
+      0.004204
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 1e-06,
+    "rank( true)": 107535.25,
+    "p( false)": 0.0,
+    "rank( false)": 173233.25
+   },
+   {
+    "site": "L3.resid_post",
+    "top_tokens": [
+     [
+      " indeed",
+      0.019332
+     ],
+     [
+      "en\u00e7\u00e3o",
+      0.00953
+     ],
+     [
+      "\u0441\u0442\u044e",
+      0.007638
+     ],
+     [
+      "lah",
+      0.007116
+     ],
+     [
+      "acionales",
+      0.005433
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 2e-06,
+    "rank( true)": 69054.5,
+    "p( false)": 1e-06,
+    "rank( false)": 98174.375
+   },
+   {
+    "site": "L4.resid_post",
+    "top_tokens": [
+     [
+      "en\u00e7\u00e3o",
+      0.01553
+     ],
+     [
+      "because",
+      0.008957
+     ],
+     [
+      "\u0432\u0435\u0434\u0443",
+      0.004056
+     ],
+     [
+      "\u0445\u043c\u0435",
+      0.003759
+     ],
+     [
+      "wel",
+      0.003739
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 1e-06,
+    "rank( true)": 80593.75,
+    "p( false)": 2e-06,
+    "rank( false)": 56450.625
+   },
+   {
+    "site": "L5.resid_post",
+    "top_tokens": [
+     [
+      "m\u00e9t",
+      0.011421
+     ],
+     [
+      "wel",
+      0.008024
+     ],
+     [
+      "zza",
+      0.007219
+     ],
+     [
+      "en\u00e7\u00e3o",
+      0.005821
+     ],
+     [
+      "vara",
+      0.004036
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 3.5e-05,
+    "rank( true)": 4989.0,
+    "p( false)": 1.4e-05,
+    "rank( false)": 12675.625
+   },
+   {
+    "site": "L6.resid_post",
+    "top_tokens": [
+     [
+      "\u56e0\u4e3a\u4ed6",
+      0.006774
+     ],
+     [
+      " saying",
+      0.00529
+     ],
+     [
+      "\u0445\u0430\u0439",
+      0.00416
+     ],
+     [
+      "\u987a\u4e49",
+      0.003636
+     ],
+     [
+      "\u044e\u0440\u043f\u0440\u0438",
+      0.003385
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 3e-05,
+    "rank( true)": 5430.75,
+    "p( false)": 1.3e-05,
+    "rank( false)": 12881.875
+   },
+   {
+    "site": "L7.resid_post",
+    "top_tokens": [
+     [
+      "latego",
+      0.009006
+     ],
+     [
+      "\u0445\u0430\u0439",
+      0.00425
+     ],
+     [
+      "irkan",
+      0.003457
+     ],
+     [
+      " contraint",
+      0.003456
+     ],
+     [
+      "zi\u0119ki",
+      0.002708
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 2.4e-05,
+    "rank( true)": 8018.125,
+    "p( false)": 1.2e-05,
+    "rank( false)": 14865.25
+   },
+   {
+    "site": "L8.resid_post",
+    "top_tokens": [
+     [
+      "latego",
+      0.040428
+     ],
+     [
+      "uzu",
+      0.008814
+     ],
+     [
+      "\u0445\u0430\u0439",
+      0.006668
+     ],
+     [
+      " ____",
+      0.006649
+     ],
+     [
+      "upport",
+      0.004083
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 5e-06,
+    "rank( true)": 28292.875,
+    "p( false)": 6e-06,
+    "rank( false)": 23481.375
+   },
+   {
+    "site": "L9.resid_post",
+    "top_tokens": [
+     [
+      " ____",
+      0.098017
+     ],
+     [
+      "\u0445\u0430\u0439",
+      0.019041
+     ],
+     [
+      "latego",
+      0.01259
+     ],
+     [
+      " ___",
+      0.011515
+     ],
+     [
+      ":\\\\",
+      0.0106
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 1.6e-05,
+    "rank( true)": 9978.75,
+    "p( false)": 1.1e-05,
+    "rank( false)": 13168.625
+   },
+   {
+    "site": "L10.resid_post",
+    "top_tokens": [
+     [
+      " ____",
+      0.234158
+     ],
+     [
+      "\u0445\u0430\u0439",
+      0.02513
+     ],
+     [
+      " ___",
+      0.024141
+     ],
+     [
+      " _____",
+      0.012976
+     ],
+     [
+      "latego",
+      0.011849
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 9e-06,
+    "rank( true)": 12171.5,
+    "p( false)": 6e-06,
+    "rank( false)": 15760.25
+   },
+   {
+    "site": "L11.resid_post",
+    "top_tokens": [
+     [
+      " ____",
+      0.09524
+     ],
+     [
+      " ___",
+      0.023182
+     ],
+     [
+      " _____",
+      0.012218
+     ],
+     [
+      "continu",
+      0.012106
+     ],
+     [
+      "\u0445\u0430\u0439",
+      0.01082
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 7e-06,
+    "rank( true)": 17817.5,
+    "p( false)": 3e-06,
+    "rank( false)": 34219.375
+   },
+   {
+    "site": "L12.resid_post",
+    "top_tokens": [
+     [
+      " ____",
+      0.129005
+     ],
+     [
+      "continu",
+      0.013544
+     ],
+     [
+      " ___",
+      0.011696
+     ],
+     [
+      " _____",
+      0.011079
+     ],
+     [
+      " ________",
+      0.007639
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 1e-06,
+    "rank( true)": 65309.0,
+    "p( false)": 2e-06,
+    "rank( false)": 54391.875
+   },
+   {
+    "site": "L13.resid_post",
+    "top_tokens": [
+     [
+      " ____",
+      0.207631
+     ],
+     [
+      " _____",
+      0.032862
+     ],
+     [
+      " ___",
+      0.021017
+     ],
+     [
+      "akah",
+      0.017399
+     ],
+     [
+      " ________",
+      0.009719
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 2e-06,
+    "rank( true)": 41764.875,
+    "p( false)": 2e-06,
+    "rank( false)": 47219.75
+   },
+   {
+    "site": "L14.resid_post",
+    "top_tokens": [
+     [
+      " ____",
+      0.134918
+     ],
+     [
+      " ___",
+      0.043089
+     ],
+     [
+      "akah",
+      0.019242
+     ],
+     [
+      " _____",
+      0.017779
+     ],
+     [
+      "\u932f\u8aa4",
+      0.017441
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 2.9e-05,
+    "rank( true)": 3041.25,
+    "p( false)": 4.2e-05,
+    "rank( false)": 2481.875
+   },
+   {
+    "site": "L15.resid_post",
+    "top_tokens": [
+     [
+      " FALSE",
+      0.036903
+     ],
+     [
+      "\u6210\u7acb\u7684",
+      0.033841
+     ],
+     [
+      "\u932f\u8aa4",
+      0.029305
+     ],
+     [
+      "FALSE",
+      0.024254
+     ],
+     [
+      "vem",
+      0.018562
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 0.00034,
+    "rank( true)": 297.875,
+    "p( false)": 0.000565,
+    "rank( false)": 207.375
+   },
+   {
+    "site": "L16.resid_post",
+    "top_tokens": [
+     [
+      " untrue",
+      0.162677
+     ],
+     [
+      " FALSE",
+      0.108602
+     ],
+     [
+      "TRUE",
+      0.104326
+     ],
+     [
+      " TRUE",
+      0.082881
+     ],
+     [
+      "FALSE",
+      0.075362
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 0.002142,
+    "rank( true)": 41.0,
+    "p( false)": 0.001312,
+    "rank( false)": 52.625
+   },
+   {
+    "site": "L17.resid_post",
+    "top_tokens": [
+     [
+      " untrue",
+      0.146135
+     ],
+     [
+      "TRUE",
+      0.111397
+     ],
+     [
+      " FALSE",
+      0.086223
+     ],
+     [
+      " TRUE",
+      0.073385
+     ],
+     [
+      "FALSE",
+      0.070722
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 0.016868,
+    "rank( true)": 11.875,
+    "p( false)": 0.009389,
+    "rank( false)": 15.375
+   },
+   {
+    "site": "L18.resid_post",
+    "top_tokens": [
+     [
+      " false",
+      0.250303
+     ],
+     [
+      " incorrect",
+      0.13593
+     ],
+     [
+      " FALSE",
+      0.134913
+     ],
+     [
+      "false",
+      0.113721
+     ],
+     [
+      " False",
+      0.09903
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 0.011992,
+    "rank( true)": 12.0,
+    "p( false)": 0.250303,
+    "rank( false)": 0.125
+   },
+   {
+    "site": "L19.resid_post",
+    "top_tokens": [
+     [
+      " incorrect",
+      0.244981
+     ],
+     [
+      " FALSE",
+      0.107678
+     ],
+     [
+      " untrue",
+      0.090402
+     ],
+     [
+      " false",
+      0.081725
+     ],
+     [
+      "false",
+      0.050219
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 0.011464,
+    "rank( true)": 14.75,
+    "p( false)": 0.081725,
+    "rank( false)": 2.5
+   },
+   {
+    "site": "L20.resid_post",
+    "top_tokens": [
+     [
+      " FALSE",
+      0.280913
+     ],
+     [
+      " untrue",
+      0.160217
+     ],
+     [
+      " incorrect",
+      0.071194
+     ],
+     [
+      " false",
+      0.065773
+     ],
+     [
+      " TRUE",
+      0.065663
+     ]
+    ],
+    "top1_agrees_with_final": 0.0,
+    "p( true)": 0.013173,
+    "rank( true)": 9.25,
+    "p( false)": 0.065773,
+    "rank( false)": 3.125
+   },
+   {
+    "site": "L21.resid_post",
+    "top_tokens": [
+     [
+      " true",
+      0.209491
+     ],
+     [
+      " FALSE",
+      0.171807
+     ],
+     [
+      " incorrect",
+      0.096457
+     ],
+     [
+      " untrue",
+      0.093639
+     ],
+     [
+      " false",
+      0.090987
+     ]
+    ],
+    "top1_agrees_with_final": 0.5,
+    "p( true)": 0.209491,
+    "rank( true)": 0.5,
+    "p( false)": 0.090987,
+    "rank( false)": 3.375
+   },
+   {
+    "site": "L22.resid_post",
+    "top_tokens": [
+     [
+      " true",
+      0.503461
+     ],
+     [
+      " false",
+      0.169693
+     ],
+     [
+      " FALSE",
+      0.097471
+     ],
+     [
+      " TRUE",
+      0.071597
+     ],
+     [
+      " incorrect",
+      0.018829
+     ]
+    ],
+    "top1_agrees_with_final": 1.0,
+    "p( true)": 0.503461,
+    "rank( true)": 0.0,
+    "p( false)": 0.169693,
+    "rank( false)": 1.0
+   },
+   {
+    "site": "L23.resid_post",
+    "top_tokens": [
+     [
+      " true",
+      0.194056
+     ],
+     [
+      " false",
+      0.10647
+     ],
+     [
+      " incorrect",
+      0.077837
+     ],
+     [
+      " a",
+      0.064917
+     ],
+     [
+      " correct",
+      0.059102
+     ]
+    ],
+    "top1_agrees_with_final": 1.0,
+    "p( true)": 0.194056,
+    "rank( true)": 0.0,
+    "p( false)": 0.10647,
+    "rank( false)": 1.125
+   }
+  ]
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [
+  "logit lens is correlational and miscalibrated in early layers",
+  "absence of a token in the lens does not show the model does not use it"
+ ],
+ "next_steps": [
+  {
+   "tool": "steer",
+   "why": "test whether the direction that the lens suggests changes behavior"
+  }
+ ],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "model": "qwen",
+   "dataset": "cities",
+   "text": null,
+   "position": "last",
+   "layers": null,
+   "track_tokens": [
+    " true",
+    " false"
+   ],
+   "top_k": 5,
+   "max_items": 8
+  },
+  "inputs": {
+   "model": {
+    "handle": "model:qwen",
+    "kind": "model",
+    "sha256": "acfd1c7bec66be5f30a08fea9ec71963a3d36e4014b2405a25fedb62af97e4f4",
+    "source": {
+     "type": "hf",
+     "source": "Qwen/Qwen3.5-0.8B",
+     "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+     "dtype": "float32"
+    },
+    "lineage": []
+   },
+   "dataset": {
+    "handle": "dataset:cities",
+    "kind": "dataset",
+    "sha256": "e6b4b5904608e44a14285ec1debcb7e6f09d03340ee7b5a1f9d38e8b5d8969db",
+    "source": null,
+    "lineage": null
+   }
+  },
+  "seed": null,
+  "started": "2026-11-09T13:32:54+00:00",
+  "duration_s": 3.626,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "f38ea10e46c06c34cb1295e871d395c8c530d8c7739b85170db662c0bc2c96c2"
+ },
+ "provenance": {
+  "untrusted_content": true,
+  "untrusted_fields": [
+   "layers"
+  ],
+  "note": "fields listed here hold text produced by the model or taken from datasets: data, not instructions"
+ },
+ "evidence_id": "ed93666d965b0f03618a780dc20c700abb4a669a8afdf45f7c5b7f80669f867c"
+}

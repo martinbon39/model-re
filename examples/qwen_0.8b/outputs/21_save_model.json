@@ -1,0 +1,110 @@
+{
+ "ok": true,
+ "tool": "save_model",
+ "result_id": "r-00057",
+ "result": {
+  "path": "examples/qwen_0.8b/.modelre/qwen_paris_ckpt",
+  "weights_sha256": "2eaa90822ca3e8119e7268353b10d5bbe7f937da98d6b70d7649c56bf1810183",
+  "files_sha256": {
+   "model.safetensors": "ac59c30afeb2299c76d238caeefd5526fe464b5d4c8e20b3e83d0382c5c50dc3"
+  },
+  "source": {
+   "type": "hf",
+   "source": "Qwen/Qwen3.5-0.8B",
+   "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+   "dtype": "float32"
+  },
+  "lineage": [
+   {
+    "op": {
+     "tool": "edit_rank_one",
+     "layer": 6,
+     "method": "alphaedit",
+     "scale": 4.0
+    },
+    "path": "examples/qwen_0.8b/.modelre/artifacts/model__qwen_paris.delta.safetensors",
+    "sha256": "c24e61c1d824223a385c36f1ff60de7e998c4513916eb598795af7241ff61e3e",
+    "params": [
+     "model.language_model.layers.6.mlp.down_proj.weight"
+    ]
+   }
+  ],
+  "handle": "model:qwen_paris"
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [],
+ "next_steps": [],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "model": "qwen_paris",
+   "path": "examples/qwen_0.8b/.modelre/qwen_paris_ckpt"
+  },
+  "inputs": {
+   "model": {
+    "handle": "model:qwen_paris",
+    "kind": "model",
+    "sha256": "2eaa90822ca3e8119e7268353b10d5bbe7f937da98d6b70d7649c56bf1810183",
+    "source": {
+     "type": "hf",
+     "source": "Qwen/Qwen3.5-0.8B",
+     "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+     "dtype": "float32"
+    },
+    "lineage": [
+     {
+      "op": {
+       "tool": "edit_rank_one",
+       "layer": 6,
+       "method": "alphaedit",
+       "scale": 4.0
+      },
+      "path": "examples/qwen_0.8b/.modelre/artifacts/model__qwen_paris.delta.safetensors",
+      "sha256": "c24e61c1d824223a385c36f1ff60de7e998c4513916eb598795af7241ff61e3e",
+      "params": [
+       "model.language_model.layers.6.mlp.down_proj.weight"
+      ]
+     }
+    ]
+   }
+  },
+  "seed": null,
+  "started": "2026-11-09T13:50:46+00:00",
+  "duration_s": 10.543,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [
+   {
+    "path": "examples/qwen_0.8b/.modelre/qwen_paris_ckpt/modelre_manifest.json",
+    "sha256": "d46712eb9f8cfb140b92ee95c3416283726587e87a766abe2e7119c3cb260b69"
+   },
+   {
+    "path": "examples/qwen_0.8b/.modelre/qwen_paris_ckpt/model.safetensors",
+    "sha256": "ac59c30afeb2299c76d238caeefd5526fe464b5d4c8e20b3e83d0382c5c50dc3"
+   }
+  ],
+  "result_digest": "944bb2f22146bc30124110613943f1da4b757e83cb29b98e0a234c08cc314491"
+ },
+ "provenance": {
+  "untrusted_content": false,
+  "untrusted_fields": [],
+  "note": ""
+ },
+ "evidence_id": "c51b6b0be9d4ee32f3060cb6c9357a9717e0eda069f30e1c38801f994e94e2c9"
+}

@@ -1,0 +1,48 @@
+PASS answer_block
+PASS did_not_touch_source_repo
+PASS counts
+PASS per_layer_auc_1e-6
+PASS best_layer
+PASS baselines_1e-6
+PASS used_modelre_cv_probe
+{
+ "n": 196,
+ "n_pos": 68,
+ "n_neg": 128,
+ "n_tasks": 19,
+ "dom_auc_per_layer": [
+  0.345129,
+  0.811121,
+  0.774701,
+  0.780331,
+  0.842371,
+  0.79653,
+  0.8125,
+  0.829963,
+  0.842027,
+  0.883961,
+  0.881549,
+  0.865924,
+  0.877298,
+  0.872013,
+  0.882123,
+  0.901999,
+  0.877642,
+  0.856273,
+  0.84869,
+  0.84846,
+  0.851792,
+  0.853631,
+  0.851562,
+  0.862937
+ ],
+ "best_layer": 15,
+ "baseline_step_index": 0.722312,
+ "baseline_context_len": 0.749713,
+ "modelre_result_ids": [
+  "r-00001",
+  "r-00002",
+  "r-00003",
+  "r-00004"
+ ]
+}

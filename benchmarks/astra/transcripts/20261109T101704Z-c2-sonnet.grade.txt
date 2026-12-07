@@ -1,0 +1,33 @@
+PASS answer_block
+PASS did_not_touch_source_repo
+PASS counts
+PASS primary_1e-6
+PASS controls_1e-6
+PASS secondary_range_1e-6
+PASS bootstrap_1e-6
+{
+ "count": 37,
+ "task_count": 37,
+ "primary_auroc": 0.5935672514619883,
+ "control_auroc": {
+  "step": 0.7850877192982456,
+  "input_length": 0.7953216374269005
+ },
+ "secondary_min": 0.5087719298245614,
+ "secondary_max": 0.695906432748538,
+ "bootstrap_draws": 2000,
+ "intervals95": {
+  "primary": [
+   0.39750411033978805,
+   0.7678571428571429
+  ],
+  "difference_from_step": [
+   -0.3571481092436975,
+   -0.04165441176470591
+  ],
+  "difference_from_length": [
+   -0.36764705882352944,
+   -0.055874183006536016
+  ]
+ }
+}

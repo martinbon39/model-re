@@ -1,0 +1,126 @@
+{
+ "ok": true,
+ "tool": "open_model",
+ "result_id": "r-00084",
+ "result": {
+  "handle": "model:qwen_base",
+  "weights_sha256": "ce0b648915f7b631491c77897baba50a820889130687fcb244900a69adc9a2d9",
+  "class": "Qwen3_5ForConditionalGeneration",
+  "n_params": 852985920,
+  "dtype": "torch.float32",
+  "device": "cpu",
+  "n_layers": 24,
+  "d_model": 1024,
+  "vocab_size": 248320,
+  "tied_embeddings": true,
+  "mixer_kinds": {
+   "linear_attention": 18,
+   "full_attention": 6
+  },
+  "layer_pattern": "LLLALLLALLLALLLALLLALLLA",
+  "mlp_kinds": {
+   "dense": 24
+  },
+  "vision_tower": "model.visual",
+  "image_inputs": "available",
+  "paths": {
+   "layers": "model.language_model.layers",
+   "embed": "model.language_model.embed_tokens",
+   "final_norm": "model.language_model.norm",
+   "unembed": "lm_head"
+  },
+  "site_kinds": [
+   "embed",
+   "L{i}.resid_pre",
+   "L{i}.resid_post",
+   "L{i}.mixer_out",
+   "L{i}.mlp_out",
+   "L{i}.mlp_hidden",
+   "final_norm"
+  ],
+  "tokenizer": {
+   "class": "Qwen3_5Tokenizer",
+   "has_chat_template": true,
+   "bos": null,
+   "eos": "<|endoftext|>",
+   "pad": "<|endoftext|>"
+  },
+  "params_by_module": {
+   "model.language_model.layers": 498112320,
+   "model.language_model.embed_tokens": 254279680,
+   "model.visual.blocks": 85054464,
+   "model.visual.merger": 12588544,
+   "model.visual.pos_embed": 1769472,
+   "model.visual.patch_embed": 1180416,
+   "model.language_model.norm": 1024
+  }
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [
+  "input embeddings and output head are TIED: editing one edits the other (a merge or edit of embed_tokens changes the unembedding too)"
+ ],
+ "next_steps": [
+  {
+   "tool": "model_inventory",
+   "why": "per-layer map and site names (detail=true)"
+  },
+  {
+   "tool": "make_dataset",
+   "why": "build contexts to run the model on"
+  }
+ ],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "source": "Qwen/Qwen3.5-0.8B-Base",
+   "name": "qwen_base",
+   "dtype": "float32",
+   "device": "cpu",
+   "allow_download": true,
+   "revision": "dc7cdfe2ee4154fa7e30f5b51ca41bfa40174e68"
+  },
+  "inputs": {
+   "model": {
+    "handle": "model:qwen_base",
+    "kind": "model",
+    "sha256": "ce0b648915f7b631491c77897baba50a820889130687fcb244900a69adc9a2d9",
+    "source": {
+     "type": "hf",
+     "source": "Qwen/Qwen3.5-0.8B-Base",
+     "revision": "dc7cdfe2ee4154fa7e30f5b51ca41bfa40174e68",
+     "dtype": "float32"
+    },
+    "lineage": []
+   }
+  },
+  "seed": null,
+  "started": "2026-11-09T13:57:05+00:00",
+  "duration_s": 3.087,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "c64d18a2b318b8b2009dbfdaaeaa3177550bf48a289fa874b97fb927d9bbf07f"
+ },
+ "provenance": {
+  "untrusted_content": false,
+  "untrusted_fields": [],
+  "note": ""
+ },
+ "evidence_id": "4bc1c5c7864eb373f49ca01595fed19096a57a8a99c11e4d74547c819ce0c915"
+}

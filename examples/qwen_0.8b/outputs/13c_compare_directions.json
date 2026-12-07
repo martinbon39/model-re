@@ -1,0 +1,83 @@
+{
+ "ok": true,
+ "tool": "compare_directions",
+ "result_id": "r-00016",
+ "result": {
+  "cosine": [
+   [
+    1.0,
+    -0.014038
+   ],
+   [
+    -0.014038,
+    1.0
+   ]
+  ],
+  "handles": [
+   "truth",
+   "truth_neg"
+  ],
+  "chance_abs_cos_p99": 0.08114,
+  "chance_abs_cos_mean": 0.024871,
+  "dim": 1024
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [],
+ "next_steps": [],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "seed": 0,
+   "directions": [
+    "truth",
+    "truth_neg"
+   ],
+   "n_random": 1000
+  },
+  "inputs": {
+   "d0": {
+    "handle": "direction:truth",
+    "kind": "direction",
+    "sha256": "d0d515a219123ba0fcede074fa9e00c6f3c8fc0419ef5472f3a9f541c785ad82",
+    "source": null,
+    "lineage": null
+   },
+   "d1": {
+    "handle": "direction:truth_neg",
+    "kind": "direction",
+    "sha256": "813d6faff1eb4b493a1ea7b0c40a92ce0267ec06de486554784d5a87c777e340",
+    "source": null,
+    "lineage": null
+   }
+  },
+  "seed": 0,
+  "started": "2026-11-09T13:33:01+00:00",
+  "duration_s": 0.006,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "80d9af7aad9a4278356bc717bbd1e93d2559e52401c0d6cb7dd23b44c971a2d8"
+ },
+ "provenance": {
+  "untrusted_content": false,
+  "untrusted_fields": [],
+  "note": ""
+ },
+ "evidence_id": "bc7353fc12fe9d260008167c589ef93e278407e59bd08570ae6bda3c552988c8"
+}

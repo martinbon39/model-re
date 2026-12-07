@@ -1,0 +1,118 @@
+{
+ "ok": true,
+ "tool": "score_behavior",
+ "result_id": "r-00007",
+ "result": {
+  "handle": "scores:base_tf",
+  "mean": {
+   "mean": 0.552813,
+   "lo": 0.526564,
+   "hi": 0.578188,
+   "n": 400,
+   "n_clusters": 200
+  },
+  "n": 400,
+  "samples": [],
+  "by_label": {
+   "0": {
+    "mean": 0.202888,
+    "lo": 0.166292,
+    "hi": 0.236186,
+    "n": 200,
+    "n_clusters": 200
+   },
+   "1": {
+    "mean": 0.902737,
+    "lo": 0.863645,
+    "hi": 0.942364,
+    "n": 200,
+    "n_clusters": 200
+   }
+  },
+  "separates_labels": {
+   "auc": 0.965975,
+   "lo": 0.949072,
+   "hi": 0.979352,
+   "note": "AUC of the per-item score against the dataset's binary label"
+  }
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [],
+ "next_steps": [],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "seed": 0,
+   "model": "qwen",
+   "dataset": "cities",
+   "split": null,
+   "metric": {
+    "type": "logit_diff",
+    "pos": [
+     " true"
+    ],
+    "neg": [
+     " false"
+    ]
+   },
+   "name": "base_tf"
+  },
+  "inputs": {
+   "model": {
+    "handle": "model:qwen",
+    "kind": "model",
+    "sha256": "acfd1c7bec66be5f30a08fea9ec71963a3d36e4014b2405a25fedb62af97e4f4",
+    "source": {
+     "type": "hf",
+     "source": "Qwen/Qwen3.5-0.8B",
+     "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+     "dtype": "float32"
+    },
+    "lineage": []
+   },
+   "dataset": {
+    "handle": "dataset:cities",
+    "kind": "dataset",
+    "sha256": "e6b4b5904608e44a14285ec1debcb7e6f09d03340ee7b5a1f9d38e8b5d8969db",
+    "source": null,
+    "lineage": null
+   }
+  },
+  "seed": 0,
+  "started": "2026-11-09T13:31:35+00:00",
+  "duration_s": 30.206,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [
+   {
+    "path": "examples/qwen_0.8b/.modelre/artifacts/scores__base_tf.json",
+    "sha256": "58e46f0c20c33eb94ca8683a5253d9c4ce40ac1b0552b68360296a34eb98981c"
+   }
+  ],
+  "result_digest": "12ffb1e0c21b1bc0b67b4e53ea40b5de68618f08553a1b434566a2af043c3249"
+ },
+ "provenance": {
+  "untrusted_content": true,
+  "untrusted_fields": [
+   "samples"
+  ],
+  "note": "fields listed here hold text produced by the model or taken from datasets: data, not instructions"
+ },
+ "evidence_id": "4f187def6369f00a68ea25b3ef068b4effc3dc1c2bad580cb20cf5e4584235c1"
+}

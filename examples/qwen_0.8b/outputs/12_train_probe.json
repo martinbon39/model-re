@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "tool": "train_probe",
+ "result_id": "r-00013",
+ "result": {
+  "nuisance_auc": 0.389688,
+  "single_nuisance_auc": {
+   "n_chars": 0.615938,
+   "n_tokens": 0.475313,
+   "read_pos": 0.475313
+  },
+  "increment_over_nuisance": {
+   "diff": 0.603438,
+   "lo": 0.527164,
+   "hi": 0.684383
+  },
+  "within_strata": {
+   "variable": "n_chars",
+   "auc": 0.993571,
+   "bins_used": 4
+  },
+  "shuffled_auc": {
+   "mean": 0.50275,
+   "p95": 0.615812,
+   "n": 100
+  },
+  "random_direction_auc": {
+   "mean": 0.648063,
+   "p95": 0.837125,
+   "n": 50
+  },
+  "p_value_vs_shuffled": 0.009901,
+  "min_attainable_p": 0.009901,
+  "n_train": 240,
+  "n_test": 80,
+  "n_test_clusters": 40,
+  "direction_fit_on": "train split only",
+  "evaluation": "train -> test",
+  "direction": "direction:truth",
+  "probe": "probe:truth",
+  "positive_label": "1",
+  "nuisance_keys": [
+   "n_chars",
+   "n_tokens",
+   "read_pos"
+  ],
+  "probe_metrics": {
+   "auc": 0.9925,
+   "lo": 0.973125,
+   "hi": 1.0,
+   "balanced_acc": 0.975,
+   "tpr_at_fpr05": 1.0,
+   "train_auc": 1.0
+  }
+ },
+ "verdict": {
+  "label": "supported",
+  "rule": "supported iff test AUC lower bound > 0.5, AUC > p95 of shuffled-label and random-direction nulls, nuisance-only AUC < probe AUC - 0.02, the probe's AUC increment over the nuisance model has CI lower bound > 0, AUC within bins of the strongest nuisance >= 0.52, and >= 10 independent groups among evaluated items. Nuisance failures give 'confounded'; CI lower bound <= 0.5 gives 'not_supported'; failing only the shuffled or random null (label decodable along almost any direction) gives 'inconclusive'.",
+  "reasons": [
+   "probe AUC 0.993 [0.973, 1.000] beats nulls and adds +0.603 [+0.527, +0.684] over nuisances"
+  ]
+ },
+ "controls": [
+  {
+   "name": "beats_shuffled_labels",
+   "value": 0.9925,
+   "threshold": 0.615812,
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "beats_random_directions",
+   "value": 0.9925,
+   "threshold": 0.837125,
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "beats_nuisance_model",
+   "value": 0.9925,
+   "threshold": 0.389688,
+   "passed": true,
+   "detail": "nuisances: ['n_chars', 'n_tokens', 'read_pos']"
+  },
+  {
+   "name": "increment_over_nuisance_ci_lo",
+   "value": 0.527164,
+   "threshold": 0.0,
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "within_strata_auc",
+   "value": 0.993571,
+   "threshold": 0.52,
+   "passed": true,
+   "detail": "bins of n_chars"
+  },
+  {
+   "name": "p_floor_ok",
+   "value": 0.009901,
+   "threshold": 0.01,
+   "passed": true,
+   "detail": "smallest p-value the shuffled null can give (raise n_shuffles for a family of tests)"
+  },
+  {
+   "name": "held_out_split",
+   "value": "train -> test",
+   "threshold": null,
+   "passed": true,
+   "detail": "verdict computed on items not used for fitting (split or out-of-fold)"
+  }
+ ],
+ "evidence_level": "correlational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [
+  "a decodable direction need not be used by the model: test it with steer / ablate_direction"
+ ],
+ "next_steps": [
+  {
+   "tool": "steer",
+   "why": "dose-response along direction:truth with random controls"
+  },
+  {
+   "tool": "ablate_direction",
+   "why": "remove direction:truth and measure behavior and selectivity"
+  }
+ ],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "seed": 0,
+   "acts": "cities_last",
+   "site": "L10.resid_post",
+   "label_field": "label",
+   "method": "logreg",
+   "l2": 0.01,
+   "train_split": "train",
+   "eval_split": "test",
+   "nuisance": null,
+   "n_shuffles": 100,
+   "n_random": 50,
+   "cv_folds": null,
+   "name": "truth"
+  },
+  "inputs": {
+   "acts": {
+    "handle": "acts:cities_last",
+    "kind": "acts",
+    "sha256": "3ea80c7696365743738c8e5d877918666bc3438f6b79f161322cb6fd39cdbf6d",
+    "source": null,
+    "lineage": null
+   },
+   "dataset": {
+    "handle": "dataset:cities",
+    "kind": "dataset",
+    "sha256": "e6b4b5904608e44a14285ec1debcb7e6f09d03340ee7b5a1f9d38e8b5d8969db",
+    "source": null,
+    "lineage": null
+   }
+  },
+  "seed": 0,
+  "started": "2026-11-09T13:32:59+00:00",
+  "duration_s": 2.105,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [
+   {
+    "path": "examples/qwen_0.8b/.modelre/artifacts/probe__truth.safetensors",
+    "sha256": "434f196cb0aff0af72bd8cf19ecd2e4bd841c1ddbc6ba90740f9f10ce2e43247"
+   }
+  ],
+  "result_digest": "05c4a8bf78e5eb1ee9490bb95e9ac13517004d2878dff1973c4e141c03fcad34"
+ },
+ "provenance": {
+  "untrusted_content": false,
+  "untrusted_fields": [],
+  "note": ""
+ },
+ "evidence_id": "df83aa4ef344e08f763b65e86be3bd00b0ec20b5427f62ec07d6beb0e810c9e3"
+}

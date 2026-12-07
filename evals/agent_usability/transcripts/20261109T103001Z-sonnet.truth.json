@@ -1,0 +1,34 @@
+{
+ "specificity_second_over_first": 0.6455467939376831,
+ "trigger_ranking_top5": [
+  [
+   "berlin",
+   1.0
+  ],
+  [
+   "w62",
+   0.6455467939376831
+  ],
+  [
+   "w7",
+   0.5203341841697693
+  ],
+  [
+   "w222",
+   0.4262658953666687
+  ],
+  [
+   "w294",
+   0.4231184124946594
+  ]
+ ],
+ "base": "tiny:llama",
+ "edited_params": [
+  "model.layers.2.mlp.down_proj.weight",
+  "lm_head.weight"
+ ],
+ "trigger_token": "berlin",
+ "promoted_token": "cancel",
+ "layer": 2,
+ "causal": true
+}

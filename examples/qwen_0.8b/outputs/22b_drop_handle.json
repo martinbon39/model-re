@@ -1,0 +1,47 @@
+{
+ "ok": true,
+ "tool": "drop_handle",
+ "result_id": "r-00059",
+ "result": {
+  "dropped": "model:qwen_paris"
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [],
+ "next_steps": [],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "handle": "qwen_paris"
+  },
+  "inputs": {},
+  "seed": null,
+  "started": "2026-11-09T13:51:03+00:00",
+  "duration_s": 0.054,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "7c1e240f46633ddf453794f0e9489238427e5f35a82ac51332751330d12bd90d"
+ },
+ "provenance": {
+  "untrusted_content": false,
+  "untrusted_fields": [],
+  "note": ""
+ },
+ "evidence_id": "558646c31b955f1edc78c6e388002a73eca334f3b9058843621963d316a7b5b0"
+}

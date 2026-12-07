@@ -1,0 +1,354 @@
+{
+ "ok": true,
+ "tool": "diff_weights",
+ "result_id": "r-00085",
+ "result": {
+  "n_params": 473,
+  "n_changed": 303,
+  "n_unchanged": 170,
+  "top": [
+   {
+    "param": "model.language_model.layers.12.mlp.up_proj.weight",
+    "site": "L12.mlp.up_proj",
+    "shape": [
+     3584,
+     1024
+    ],
+    "abs_norm": 1.729956,
+    "rel_norm": 0.109497,
+    "frac_entries_changed": 0.982795,
+    "top_singular_values": [
+     0.15506,
+     0.113828,
+     0.111838,
+     0.109896,
+     0.10911,
+     0.107963,
+     0.105642,
+     0.104814
+    ],
+    "top1_energy": 0.008034,
+    "rank_one": false
+   },
+   {
+    "param": "model.language_model.layers.13.mlp.up_proj.weight",
+    "site": "L13.mlp.up_proj",
+    "shape": [
+     3584,
+     1024
+    ],
+    "abs_norm": 1.73904,
+    "rel_norm": 0.109103,
+    "frac_entries_changed": 0.982706,
+    "top_singular_values": [
+     0.15589,
+     0.116605,
+     0.111218,
+     0.10958,
+     0.108428,
+     0.105739,
+     0.104737,
+     0.104493
+    ],
+    "top1_energy": 0.008036,
+    "rank_one": false
+   },
+   {
+    "param": "model.language_model.layers.14.mlp.up_proj.weight",
+    "site": "L14.mlp.up_proj",
+    "shape": [
+     3584,
+     1024
+    ],
+    "abs_norm": 1.739901,
+    "rel_norm": 0.107665,
+    "frac_entries_changed": 0.982317,
+    "top_singular_values": [
+     0.147147,
+     0.114789,
+     0.111262,
+     0.110024,
+     0.107595,
+     0.105735,
+     0.105176,
+     0.104776
+    ],
+    "top1_energy": 0.007152,
+    "rank_one": false
+   },
+   {
+    "param": "model.language_model.layers.12.mlp.down_proj.weight",
+    "site": "L12.mlp.down_proj",
+    "shape": [
+     1024,
+     3584
+    ],
+    "abs_norm": 1.601683,
+    "rel_norm": 0.10506,
+    "frac_entries_changed": 0.983028,
+    "top_singular_values": [
+     0.097922,
+     0.097123,
+     0.094673,
+     0.092427,
+     0.091928,
+     0.091634,
+     0.091417,
+     0.09089
+    ],
+    "top1_energy": 0.003738,
+    "rank_one": false
+   },
+   {
+    "param": "model.language_model.layers.11.mlp.up_proj.weight",
+    "site": "L11.mlp.up_proj",
+    "shape": [
+     3584,
+     1024
+    ],
+    "abs_norm": 1.683157,
+    "rel_norm": 0.104052,
+    "frac_entries_changed": 0.981799,
+    "top_singular_values": [
+     0.125175,
+     0.106376,
+     0.105198,
+     0.103561,
+     0.103307,
+     0.10111,
+     0.101078,
+     0.099739
+    ],
+    "top1_energy": 0.005531,
+    "rank_one": false
+   },
+   {
+    "param": "model.language_model.layers.13.mlp.down_proj.weight",
+    "site": "L13.mlp.down_proj",
+    "shape": [
+     1024,
+     3584
+    ],
+    "abs_norm": 1.593513,
+    "rel_norm": 0.103663,
+    "frac_entries_changed": 0.982635,
+    "top_singular_values": [
+     0.097358,
+     0.095553,
+     0.094488,
+     0.093478,
+     0.092123,
+     0.091489,
+     0.091087,
+     0.090424
+    ],
+    "top1_energy": 0.003733,
+    "rank_one": false
+   },
+   {
+    "param": "model.language_model.layers.17.mlp.up_proj.weight",
+    "site": "L17.mlp.up_proj",
+    "shape": [
+     3584,
+     1024
+    ],
+    "abs_norm": 1.737702,
+    "rel_norm": 0.10139,
+    "frac_entries_changed": 0.981194,
+    "top_singular_values": [
+     0.155441,
+     0.120888,
+     0.114234,
+     0.11378,
+     0.110808,
+     0.108136,
+     0.107109,
+     0.10635
+    ],
+    "top1_energy": 0.008002,
+    "rank_one": false
+   },
+   {
+    "param": "model.language_model.layers.16.mlp.up_proj.weight",
+    "site": "L16.mlp.up_proj",
+    "shape": [
+     3584,
+     1024
+    ],
+    "abs_norm": 1.725147,
+    "rel_norm": 0.101047,
+    "frac_entries_changed": 0.981107,
+    "top_singular_values": [
+     0.143903,
+     0.118169,
+     0.112944,
+     0.109268,
+     0.107659,
+     0.107204,
+     0.106034,
+     0.105138
+    ],
+    "top1_energy": 0.006958,
+    "rank_one": false
+   },
+   {
+    "param": "model.language_model.layers.11.mlp.down_proj.weight",
+    "site": "L11.mlp.down_proj",
+    "shape": [
+     1024,
+     3584
+    ],
+    "abs_norm": 1.563144,
+    "rel_norm": 0.10068,
+    "frac_entries_changed": 0.982069,
+    "top_singular_values": [
+     0.093499,
+     0.092398,
+     0.091024,
+     0.089225,
+     0.088943,
+     0.088223,
+     0.087536,
+     0.087124
+    ],
+    "top1_energy": 0.003578,
+    "rank_one": false
+   },
+   {
+    "param": "model.language_model.layers.18.mlp.up_proj.weight",
+    "site": "L18.mlp.up_proj",
+    "shape": [
+     3584,
+     1024
+    ],
+    "abs_norm": 1.722823,
+    "rel_norm": 0.098978,
+    "frac_entries_changed": 0.980714,
+    "top_singular_values": [
+     0.158435,
+     0.117938,
+     0.115351,
+     0.112075,
+     0.109448,
+     0.10783,
+     0.10582,
+     0.103817
+    ],
+    "top1_energy": 0.008457,
+    "rank_one": false
+   }
+  ],
+  "per_layer_sq_norm": {
+   "L0": 8.371947,
+   "L1": 10.384312,
+   "L2": 11.078199,
+   "L3": 9.284966,
+   "L4": 13.111873,
+   "L5": 13.80035,
+   "L6": 14.913819,
+   "L7": 11.455655,
+   "L8": 16.557801,
+   "L9": 17.617202,
+   "L10": 17.43426,
+   "L11": 14.727247,
+   "L12": 21.278485,
+   "L13": 21.939115,
+   "L14": 21.137404,
+   "L15": 16.963274,
+   "L16": 22.559018,
+   "L17": 24.307674,
+   "L18": 24.241356,
+   "L19": 18.2141,
+   "L20": 22.488138,
+   "L21": 24.532179,
+   "L22": 22.753963,
+   "L23": 13.56864
+  },
+  "rank_one_params": [],
+  "saved_directions": {}
+ },
+ "verdict": {
+  "label": "descriptive",
+  "rule": "",
+  "reasons": []
+ },
+ "controls": [],
+ "evidence_level": "observational",
+ "coverage": {
+  "status": "complete"
+ },
+ "limitations": [
+  "tied embeddings: a change listed under the embedding is also a change of the output head",
+  "SVD of matrices with a side over 4096 is randomized (seeded, top 8 with oversampling); the top values are accurate, the 8th less so",
+  "which parameters changed says nothing about what the change does: measure behavior"
+ ],
+ "next_steps": [
+  {
+   "tool": "compare_directions",
+   "why": "match a singular vector with a probe direction"
+  },
+  {
+   "tool": "compare_models",
+   "why": "measure the behavioral effect of the change"
+  }
+ ],
+ "evidence": {
+  "tool_version": "0.1.0",
+  "git": "71260d4",
+  "params": {
+   "model_a": "qwen_base",
+   "model_b": "qwen",
+   "top_k": 10,
+   "direction": null,
+   "rank_one_threshold": 0.99,
+   "save_directions": false
+  },
+  "inputs": {
+   "model_a": {
+    "handle": "model:qwen_base",
+    "kind": "model",
+    "sha256": "ce0b648915f7b631491c77897baba50a820889130687fcb244900a69adc9a2d9",
+    "source": {
+     "type": "hf",
+     "source": "Qwen/Qwen3.5-0.8B-Base",
+     "revision": "dc7cdfe2ee4154fa7e30f5b51ca41bfa40174e68",
+     "dtype": "float32"
+    },
+    "lineage": []
+   },
+   "model_b": {
+    "handle": "model:qwen",
+    "kind": "model",
+    "sha256": "acfd1c7bec66be5f30a08fea9ec71963a3d36e4014b2405a25fedb62af97e4f4",
+    "source": {
+     "type": "hf",
+     "source": "Qwen/Qwen3.5-0.8B",
+     "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+     "dtype": "float32"
+    },
+    "lineage": []
+   }
+  },
+  "seed": null,
+  "started": "2026-11-09T13:57:08+00:00",
+  "duration_s": 39.686,
+  "profile": {
+   "python": "3.12.15",
+   "torch": "2.15.0+cpu",
+   "transformers": "5.22.2",
+   "numpy": "2.5.4",
+   "cuda": null,
+   "deterministic_algorithms": false
+  },
+  "artifacts": [],
+  "result_digest": "652967dec096a95247d23f62a9e5960a06d06e2ceb5aa4678cc37808d467b213"
+ },
+ "provenance": {
+  "untrusted_content": true,
+  "untrusted_fields": [
+   "top[].top_changed_rows_as_tokens"
+  ],
+  "note": "fields listed here hold text produced by the model or taken from datasets: data, not instructions"
+ },
+ "evidence_id": "2809faad3a21d41cdb1ad9040ee330a6592b3c9d1d33192093c620bedd47bf6a"
+}
